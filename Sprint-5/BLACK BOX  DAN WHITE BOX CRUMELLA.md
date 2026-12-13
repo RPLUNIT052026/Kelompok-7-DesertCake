@@ -4,7 +4,6 @@ Objek uji: Web **Crumella** (`https://rplunit052026.github.io/Kelompok-7/`), bro
 
 Struktur form checkout Crumella: `Nama penerima`, `Alamat pengiriman`, `Metode pembayaran` (Transfer bank / E-wallet / Bayar di tempat (COD)), `Ringkasan pesanan`. Checkout hanya bisa dibuka dari keranjang (`Your sweet cart`). Tidak ada kolom WhatsApp dan tidak ada kode pesanan.
 
-> Bukti: screenshot di `Testing/dokumentasi/`.
 
 ---
 

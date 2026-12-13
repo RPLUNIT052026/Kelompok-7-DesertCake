@@ -50,6 +50,9 @@
   #menu,#menu button,#menu input,#dProd,#dProd button{font-family:Poppins,system-ui,sans-serif}
   #menu h2,#menu h3,#dProd h3{font-family:Poppins,system-ui,sans-serif!important;font-weight:700!important;letter-spacing:-.01em}
   .korsel .raksasa{font:700 clamp(36px,8.5vw,108px)/1.1 Poppins,system-ui,sans-serif;letter-spacing:-.035em}
+  /* ===== Judul section lebih kecil ===== */
+  #menu h2{font-size:clamp(24px,3.4vw,38px)!important;line-height:1.2;margin-bottom:6px}
+  #menu h2 + p{font-size:15px}
   /* ===== Animasi kalem ===== */
   #menu h2::after{content:none}
   .korsel .hias{display:none}
@@ -63,13 +66,36 @@
   #menu .card .pic img{transition:transform .7s cubic-bezier(.16,1,.3,1)}
   @keyframes naik{from{opacity:0;transform:translateY(28px)}}
   @media(min-width:761px){.korsel{min-height:700px}.korsel .pp{top:55%;width:380px}.korsel .lingkar{top:55%;width:420px}}
-  /* ===== Kotak merah ===== */
-  #menu .korsel{background:var(--wine);box-shadow:none;color:#f9e4cf}
+  /* ===== Kotak merah gradasi ===== */
+  #menu .korsel{
+    background:
+      radial-gradient(circle at 50% 55%,rgba(214,110,96,.42) 0%,rgba(214,110,96,0) 50%),
+      linear-gradient(160deg,#8a2a31 0%,#5c161b 55%,#3a0c10 100%);
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 24px 50px rgba(92,22,27,.35);
+    color:#f9e4cf}
   #menu .korsel .raksasa{color:#f9e4cf}
-  #menu .korsel .lingkar{box-shadow:0 0 0 22px rgba(245,213,184,.08),0 0 0 23px rgba(245,213,184,.3)}
   #menu .korsel .panah{border-color:#f5d5b8;color:#f9e4cf}
   #menu .korsel .panah:hover{background:#f5d5b8;color:#5c161b}
   #menu .korsel .btn{background:#fff;color:#5c161b}
+  /* ===== Lingkaran alas piring ===== */
+  #menu .korsel .lingkar{
+    opacity:1;
+    background:
+      radial-gradient(circle at 50% 36%,rgba(255,255,255,.2),rgba(255,255,255,0) 60%),
+      radial-gradient(circle,var(--w,#b87a5c) 0%,rgba(0,0,0,0) 72%)!important;
+    border:1px solid rgba(245,213,184,.28);
+    box-shadow:
+      0 0 0 18px rgba(245,213,184,.07),
+      0 0 0 19px rgba(245,213,184,.22),
+      0 0 0 46px rgba(245,213,184,.04),
+      0 0 0 47px rgba(245,213,184,.14),
+      inset 0 -30px 60px rgba(0,0,0,.28),
+      inset 0 20px 40px rgba(255,255,255,.08)}
+  #menu .korsel .pp img{filter:drop-shadow(0 30px 28px rgba(0,0,0,.45)) drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+  #menu .korsel [data-pos="1"],#menu .korsel [data-pos="-1"]{filter:saturate(.85) brightness(.9)}
+  @media(min-width:761px){
+    #menu .korsel::after{content:"";position:absolute;left:50%;top:calc(55% + 175px);width:300px;height:36px;translate:-50% 0;background:radial-gradient(ellipse,rgba(0,0,0,.38),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:1;pointer-events:none}
+  }
   /* ===== Popup detail ===== */
   #dProd{margin:auto;width:min(920px,94vw);max-height:90vh;overflow-x:hidden}
   #dProd[open]{display:grid;grid-template-columns:1fr 1fr;animation:naik .6s cubic-bezier(.16,1,.3,1)}
@@ -116,7 +142,7 @@
     var s = SLIDE[aktif], item = ITEMS.find(function (x) { return x.id === s.id; });
     piring.forEach(function (b, k) { b.dataset.pos = ((k - aktif + n + 2) % n) - 2; });
     var judul = kotak.querySelector('.raksasa'), lingkar = kotak.querySelector('.lingkar');
-    judul.textContent = s.judul; lingkar.style.background = s.warna;
+    judul.textContent = s.judul; lingkar.style.setProperty('--w', s.warna);
     kotak.querySelector('.info').innerHTML = '<span>0' + (aktif + 1) + ' / 0' + n + '</span><b>' + item.n + ' · ' + fmt(item.p) + '</b>' + item.d;
     kotak.querySelectorAll('.hias').forEach(function (h) { h.style.color = s.warna; });
     segar(judul); segar(lingkar);

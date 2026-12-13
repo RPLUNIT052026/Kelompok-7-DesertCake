@@ -1,4 +1,4 @@
-# Demo Checklist — Crumella
+# Demo Checklist — Crumella : Cake & Dessert
 
 1. Buka aplikasi web (`https://rplunit052026.github.io/Kelompok-7/`) dan tunjukkan menu *header* (`Beranda`, `Menu`, `Cara pesan`, `Promo`, `Tentang`, `Kontak`), tombol `Masuk` dan `Keranjang`, serta *hero* "Sweet Moments, Better Days" beserta tombol `Lihat menu` dan `Daftar & dapat diskon`.
 2. Tunjukkan bagian `Cara pesan`, lalu buka `Menu` untuk memperlihatkan kolom pencarian, `Menu populer`, dan `Semua menu` (*dessert* dan minuman). Pilih produk, tambahkan ke `Keranjang`, lalu buka `Keranjang` untuk memperlihatkan daftar pesanan dan perubahan jumlah item.

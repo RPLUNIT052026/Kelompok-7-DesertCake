@@ -58,14 +58,16 @@ Langkah pemesanan, kategori, dan kartu menu dibuat oleh JavaScript. Dengan JS ak
 
 **Bukti**
 
-![Source #menu, baris 44–54]<img width="1266" height="352" alt="tc nav 01 b source cara dan menu" src="https://github.com/user-attachments/assets/1624adc9-0aec-4c38-b147-bfd7b194a778" />
+![Source #menu, baris 44–54]<img width="1250" height="236" alt="tc cnt 01 b source menu" src="https://github.com/user-attachments/assets/bb8d85ad-5fc5-4037-9513-e546068aae6f" />
 
 *tc-cnt-01-b-source-menu.png — View Page Source `#menu`: hanya judul dan elemen kosong.*
 
-![Source #cara dan #menu, baris 37–55](bukti/tc-nav-01-b-source-cara-dan-menu.png)
+![Source #cara dan #menu, baris 37–55]<img width="1266" height="352" alt="tc nav 01 b source cara dan menu" src="https://github.com/user-attachments/assets/03a1ed74-61e8-4e3d-81fb-be32ef015100" />
+
 *tc-nav-01-b-source-cara-dan-menu.png — `#steps` pada baris 41 kosong (bukti ini juga dipakai TC-NAV-01).*
 
-![Cara pesan dengan JavaScript aktif](bukti/tc-cnt-01-a-cara-pesan-js-aktif.png)
+![Cara pesan dengan JavaScript aktif]<img width="1600" height="552" alt="tc cnt 01 a cara pesan js aktif" src="https://github.com/user-attachments/assets/a6a22f5e-a3c1-4be6-bc53-bb0cf1857f4f" />
+
 *tc-cnt-01-a-cara-pesan-js-aktif.png — Cara pesan tampil normal saat JS aktif.*
 
 ---
@@ -97,7 +99,8 @@ Sebagian sesuai BUG-03.
 
 **Bukti**
 
-![Jendela Pesanan diterima](bukti/tc-cnt-02-a-modal-pesanan-diterima.png)
+![Jendela Pesanan diterima]<img width="1599" height="899" alt="tc cnt 02 a modal pesanan diterima" src="https://github.com/user-attachments/assets/dfce5082-b603-4d7a-89fa-c65f06eb14c2" />
+
 *tc-cnt-02-a-modal-pesanan-diterima.png — empat tahap pelacakan.*
 
 ![Footer](bukti/tc-cnt-04-a-footer.png)
@@ -106,7 +109,8 @@ Sebagian sesuai BUG-03.
 ![Kontak dan jam buka](bukti/tc-cnt-03-a-kontak-lokasi-peta.png)
 *tc-cnt-03-a-kontak-lokasi-peta.png — jam buka berbeda antara hari kerja dan akhir pekan.*
 
-![Hero](bukti/tc-nav-01-a-navbar-dan-hero.png)
+![Hero]<img width="1366" height="768" alt="tc nav 01 a navbar dan hero" src="https://github.com/user-attachments/assets/119f8738-ce89-4b3f-ace6-1e9b2511679b" />
+
 *tc-nav-01-a-navbar-dan-hero.png — kalimat hero "pantau sampai ke depan pintumu".*
 
 ---
@@ -136,7 +140,8 @@ Sebagian sesuai BUG-03.
 
 **Bukti**
 
-![Kontak dan peta](bukti/tc-cnt-03-a-kontak-lokasi-peta.png)
+![Kontak dan peta]<img width="1160" height="603" alt="tc cnt 03 a kontak lokasi peta" src="https://github.com/user-attachments/assets/f2c273af-1f8e-488e-aa1c-e4fe417f983f" />
+
 *tc-cnt-03-a-kontak-lokasi-peta.png — peta, alamat tanpa nama jalan, dan tombol WhatsApp.*
 
 ---
@@ -163,7 +168,8 @@ Sebagian sesuai BUG-03.
 
 **Bukti**
 
-![Footer](bukti/tc-cnt-04-a-footer.png)
+![Footer]<img width="948" height="288" alt="tc cnt 04 a footer" src="https://github.com/user-attachments/assets/ef11a4ff-92b5-425a-88bf-c6bb877166ae" />
+
 *tc-cnt-04-a-footer.png — email bergaris bawah, Instagram tanpa garis bawah.*
 
 ---
@@ -187,7 +193,8 @@ Sebagian sesuai BUG-03.
 
 **Bukti**
 
-![Judul promo](bukti/tc-cnt-05-a-promo-judul-inggris.png)
+![Judul promo]<img width="1233" height="605" alt="tc cnt 05 a promo judul inggris" src="https://github.com/user-attachments/assets/12482217-bac2-47b5-9de3-f9920e8f3a76" />
+
 *tc-cnt-05-a-promo-judul-inggris.png — "Get a sweet offer!" di tengah teks berbahasa Indonesia.*
 
 ---
@@ -214,7 +221,8 @@ Sebagian sesuai BUG-03.
 
 **Bukti**
 
-![Jam buka di desktop](bukti/tc-cnt-03-a-kontak-lokasi-peta.png)
+![Jam buka di desktop]<img width="1160" height="603" alt="tc cnt 03 a kontak lokasi peta" src="https://github.com/user-attachments/assets/f0dcd605-19ec-4017-8963-1ab1802a4f9e" />
+
 *tc-cnt-03-a-kontak-lokasi-peta.png — tampilan desktop (langkah 1).*
 
 ---
@@ -240,10 +248,12 @@ Sebagian sesuai BUG-03.
 
 **Bukti**
 
-![Section promo](bukti/tc-prm-01-a-promo-tombol.png)
+![Section promo]<img width="1231" height="459" alt="tc prm 01 a promo tombol" src="https://github.com/user-attachments/assets/dd861b07-411d-47e8-a9f6-7781ddc0b07b" />
+
 *tc-prm-01-a-promo-tombol.png — teks promo dan tombol "Daftar sekarang".*
 
-![Hero](bukti/tc-nav-01-a-navbar-dan-hero.png)
+![Hero]<img width="1366" height="768" alt="tc nav 01 a navbar dan hero" src="https://github.com/user-attachments/assets/e7472f56-e70b-4dac-b9e3-235f1881c1a9" />
+
 *tc-nav-01-a-navbar-dan-hero.png — tombol hero "Daftar & dapat diskon".*
 
 ---
@@ -272,10 +282,12 @@ Sebagian sesuai BUG-03.
 
 **Bukti**
 
-![Navbar](bukti/tc-nav-01-a-navbar-dan-hero.png)
+![Navbar]<img width="1366" height="768" alt="tc nav 01 a navbar dan hero" src="https://github.com/user-attachments/assets/bfe16d9a-fa17-49b8-a516-c6cef40bf7a3" />
+
 *tc-nav-01-a-navbar-dan-hero.png — urutan navbar.*
 
-![Source #cara dan #menu](bukti/tc-nav-01-b-source-cara-dan-menu.png)
+![Source #cara dan #menu]<img width="1266" height="352" alt="tc nav 01 b source cara dan menu" src="https://github.com/user-attachments/assets/f14acdf9-660b-433e-a175-eb32b4886bd1" />
+
 *tc-nav-01-b-source-cara-dan-menu.png — `#cara` (baris 38) berada sebelum `#menu` (baris 44).*
 
 ---
@@ -315,10 +327,12 @@ Temuan ini **tidak mendukung** deskripsi awal BUG-04 (*Keranjang0* menempel dan 
 
 **Bukti**
 
-![Source header](bukti/tc-a11y-01-a-source-header.png)
+![Source header]<img width="1306" height="147" alt="tc a11y 01 a source header" src="https://github.com/user-attachments/assets/84991968-45d5-447d-b716-ab46b0c4d884" />
+
 *tc-a11y-01-a-source-header.png — baris 15–20: tombol Masuk dan Keranjang beserta `aria-label`.*
 
-![Source pencarian](bukti/tc-cnt-01-b-source-menu.png)
+![Source pencarian]<img width="1250" height="236" alt="tc cnt 01 b source menu" src="https://github.com/user-attachments/assets/460687bd-bcec-4272-8007-84f1fb2bb45e" />
+
 *tc-cnt-01-b-source-menu.png — baris 48: ikon `aria-hidden` dan `aria-label="Cari menu"`.*
 
 ---

@@ -77,18 +77,14 @@
   #menu .korsel .panah{border-color:#f5d5b8;color:#f9e4cf}
   #menu .korsel .panah:hover{background:#f5d5b8;color:#5c161b}
   #menu .korsel .btn{background:#fff;color:#5c161b}
-  /* ===== Lingkaran alas piring ===== */
+    /* ===== Lingkaran alas piring: 1 warna coklat, judul di belakang ===== */
+  #menu .korsel .raksasa{z-index:0}
   #menu .korsel .lingkar{
+    z-index:1;
     opacity:1;
-    background:
-      radial-gradient(circle at 50% 36%,rgba(255,255,255,.2),rgba(255,255,255,0) 60%),
-      radial-gradient(circle,var(--w,#b87a5c) 0%,rgba(0,0,0,0) 72%)!important;
-    border:1px solid rgba(245,213,184,.28);
+    background:#7a4a2e!important;
+    border:none;
     box-shadow:
-      0 0 0 18px rgba(245,213,184,.07),
-      0 0 0 19px rgba(245,213,184,.22),
-      0 0 0 46px rgba(245,213,184,.04),
-      0 0 0 47px rgba(245,213,184,.14),
       inset 0 -30px 60px rgba(0,0,0,.28),
       inset 0 20px 40px rgba(255,255,255,.08)}
   #menu .korsel .pp img{filter:drop-shadow(0 30px 28px rgba(0,0,0,.45)) drop-shadow(0 4px 6px rgba(0,0,0,.25))}

@@ -11,7 +11,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Status-Sprint%204%20Berjalan-5C171B?style=for-the-badge" alt="Status"/>
+<img src="https://img.shields.io/badge/Status-Sprint%205%20Berjalan-5C171B?style=for-the-badge" alt="Status"/>
 <img src="https://img.shields.io/badge/Metodologi-Agile%20%7C%20Scrum-8B4A4A?style=for-the-badge" alt="Metodologi"/>
 <img src="https://img.shields.io/badge/Kelompok-7-B87A6E?style=for-the-badge" alt="Kelompok 7"/>
 <img src="https://img.shields.io/badge/Mata%20Kuliah-Rekayasa%20Perangkat%20Lunak-C99A87?style=for-the-badge" alt="RPL"/>
@@ -20,12 +20,12 @@
 <br/><br/>
 
 <a href="https://rplunit052026.github.io/Kelompok-7/"><img src="https://img.shields.io/badge/%F0%9F%A7%81%20LIVE%20DEMO-Kunjungi%20Website-5C171B?style=for-the-badge&labelColor=8B4A4A" alt="Live Demo"/></a>
-<a href="https://github.com/RPLUNIT052026/Kelompok-7"><img src="https://img.shields.io/badge/%F0%9F%8D%B0%20REPOSITORY-Kelompok--7-B87A6E?style=for-the-badge&labelColor=8B4A4A&logo=github&logoColor=F8E3D2" alt="Repository"/></a>
+<a href="https://github.com/RPLUNIT052026/Kelompok-7-DesertCake"><img src="https://img.shields.io/badge/%F0%9F%8D%B0%20REPOSITORY-Kelompok--7-B87A6E?style=for-the-badge&labelColor=8B4A4A&logo=github&logoColor=F8E3D2" alt="Repository"/></a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/SWEETIE-4%20Anggota-5C171B?style=flat-square" alt="Anggota"/>
-<img src="https://img.shields.io/badge/SPRINT-4%20Siklus-8B4A4A?style=flat-square" alt="Sprint"/>
+<img src="https://img.shields.io/badge/SPRINT-5%20Siklus-8B4A4A?style=flat-square" alt="Sprint"/>
 <img src="https://img.shields.io/badge/MENU-26%20Item-B87A6E?style=flat-square" alt="Menu"/>
 <img src="https://img.shields.io/badge/LAYAR-10%20Desain-C99A87?style=flat-square" alt="Layar"/>
 <img src="https://img.shields.io/badge/KATEGORI-4%20Jenis-D9A891?style=flat-square" alt="Kategori"/>
@@ -142,120 +142,163 @@ flowchart LR
 <h2 align="center">🚀 Perjalanan Sprint</h2>
 
 <p align="center">
-  Crumella dikerjakan dengan pendekatan <b>Agile/Scrum</b> dalam empat sprint.<br/>
+  Crumella dikerjakan dengan pendekatan <b>Agile/Scrum</b> dalam lima sprint.<br/>
   Setiap sprint dibagi menjadi tahap-tahap kecil agar progres mudah dipantau.
 </p>
 
 ```mermaid
 flowchart LR
-    S1["🧁 Sprint 1<br/>Inisiasi dan Charter"] --> S2["🎨 Sprint 2<br/>Desain UI/UX"]
-    S2 --> S3["💻 Sprint 3<br/>Implementasi Website"]
-    S3 --> S4["📑 Sprint 4<br/>Analisis dan Dokumentasi"]
+    S1["🧁 Sprint 1<br/>Inisiasi, Desain dan Arsitektur"] --> S2["🎨 Sprint 2<br/>Pemodelan Sistem"]
+    S2 --> S3["💻 Sprint 3<br/>Implementasi"]
+    S3 --> S4["🧪 Sprint 4<br/>Pengujian dan Dokumentasi"]
+    S4 --> S5["🔍 Sprint 5<br/>Black Box dan White Box"]
 
     classDef done fill:#5C171B,stroke:#5C171B,color:#F8E3D2;
     classDef now fill:#F5CFB3,stroke:#B87A6E,color:#5C171B;
     class S1,S2,S3 done
-    class S4 now
+    class S4,S5 now
 ```
 
 <div align="center">
 
 | Sprint | Fokus | Status |
 |:---:|:---|:---:|
-| **Sprint 1** | Inisiasi proyek, konsep, dan project charter | ✅ Selesai |
-| **Sprint 2** | Perancangan desain UI/UX seluruh layar | ✅ Selesai |
-| **Sprint 3** | Implementasi dan deployment website | ✅ Selesai |
-| **Sprint 4** | Analisis sistem, laporan akhir, dan finalisasi | 🔄 Berjalan |
+| **Sprint 1** | Charter, function point, desain UX/UI, ERD, dan arsitektur sistem | ✅ Selesai |
+| **Sprint 2** | Pemodelan sistem dengan diagram UML | ✅ Selesai |
+| **Sprint 3** | Prototipe halaman, website pembeli dan admin, serta deployment | ✅ Selesai |
+| **Sprint 4** | Rencana pengujian, test case, bug report, dan laporan sprint | 🔄 Berjalan |
+| **Sprint 5** | Black Box dan White Box Testing pada checkout dan keranjang | 🔄 Berjalan |
 
 </div>
 
-### 🧁 Sprint 1: Inisiasi dan Project Charter
+### 🧁 Sprint 1: Inisiasi, Desain dan Arsitektur
 
-> Menentukan arah proyek: apa yang dibuat, untuk siapa, dan siapa mengerjakan apa.
-
-| Tahap | Kegiatan | Status |
-|:---:|:---|:---:|
-| **1A** | Riset ide dan konsep Crumella, nama, serta tagline *Sweet Moments, Better Days* | ✅ Selesai |
-| **1B** | Penentuan palet warna dan identitas visual (Peach, Rose, Maroon) | ✅ Selesai |
-| **1C** | Penyusunan Project Charter: lingkup, kategori produk, metode Agile/Scrum, dan peran tim | ✅ Selesai |
-
-### 🎨 Sprint 2: Desain UI/UX
-
-> Menerjemahkan konsep menjadi layar-layar aplikasi yang manis dan mudah dipakai.
+> Menentukan arah proyek: apa yang dibuat, untuk siapa, dan bagaimana rancangannya.
 
 | Tahap | Kegiatan | Status |
 |:---:|:---|:---:|
-| **2A** | Desain layar awal: splash, onboarding, log in / sign up, dan home | ✅ Selesai |
-| **2B** | Desain layar transaksi: menu, detail produk, keranjang, checkout, profil, dan edit profil | ✅ Selesai |
-| **2C** | Revisi dan penyempurnaan UX/UI berdasarkan evaluasi tim | ✅ Selesai |
+| **1A** | Penyusunan Project Charter serta Perhitungan Function Point dan Product Backlog | ✅ Selesai |
+| **1B** | Rancangan UX/UI dan wireframe (13 layar), flowchart pemesanan, dan ERD | ✅ Selesai |
+| **1C** | Arsitektur sistem, setup kode (struktur folder dan skema database), dan proposal proyek | ✅ Selesai |
 
-### 💻 Sprint 3: Implementasi Website
+### 🎨 Sprint 2: Pemodelan Sistem
 
-> Mengubah desain menjadi website yang bisa dibuka dan dipakai.
-
-| Tahap | Kegiatan | Status |
-|:---:|:---|:---:|
-| **3A** | Kerangka halaman dan navigasi atas (menu, keranjang, cara memesan) dengan HTML, CSS, dan JavaScript | ✅ Selesai |
-| **3B** | Katalog 26 menu, pencarian dan kategori, keranjang, checkout, serta log in | ✅ Selesai |
-| **3C** | Deployment ke GitHub Pages dan penyesuaian foto menu dengan desain | ✅ Selesai |
-
-### 📑 Sprint 4: Analisis Sistem dan Dokumentasi
-
-> Merapikan semua dokumentasi dan menutup proyek dengan laporan akhir.
+> Menerjemahkan kebutuhan menjadi model sistem yang jelas dengan pendekatan OOAD.
 
 | Tahap | Kegiatan | Status |
 |:---:|:---|:---:|
-| **4A** | Pemodelan sistem: Use Case, Context, Activity, Sequence, dan Class Diagram | ✅ Selesai |
-| **4B** | Penyusunan Laporan Final Project (7 bab) | 🔄 Berjalan |
-| **4C** | Finalisasi tampilan website dan persiapan demonstrasi | ⏳ Berikutnya |
+| **2A** | Analisis sistem, Use Case Diagram (3 aktor, 13 use case), dan Context Diagram | ✅ Selesai |
+| **2B** | Activity, Sequence, Class, dan State Diagram | ✅ Selesai |
+| **2C** | Diagram UML berbasis Function Point: Login, Cari dan Detail Produk, Keranjang, serta Admin Ubah Status | ✅ Selesai |
+
+### 💻 Sprint 3: Implementasi
+
+> Mengubah rancangan menjadi halaman dan website yang bisa dibuka dan dipakai.
+
+| Tahap | Kegiatan | Status |
+|:---:|:---|:---:|
+| **3A** | Prototipe halaman: Login, Pembeli, Payment Gateway, dan Admin | ✅ Selesai |
+| **3B** | Website pembeli dan admin dengan HTML, CSS, dan JavaScript: menu, pencarian, keranjang, checkout, serta pengelolaan pesanan | ✅ Selesai |
+| **3C** | Deployment ke GitHub Pages melalui GitHub Actions dan penyesuaian foto menu | ✅ Selesai |
+
+### 🧪 Sprint 4: Pengujian dan Dokumentasi
+
+> Memastikan alur utama berjalan baik dan mencatat temuan secara rapi.
+
+| Tahap | Kegiatan | Status |
+|:---:|:---|:---:|
+| **4A** | Sprint 4 Plan dan Master Test Cases (`TC-01` sampai `TC-10`) | ✅ Selesai |
+| **4B** | Audit statis dan Bug & Improvement Notes: 12 temuan (2 High, 4 Medium, 6 Low) | ✅ Selesai |
+| **4C** | Laporan Sprint 4, Demo Checklist, serta pengujian di browser dan perbaikan bug | 🔄 Berjalan |
+
+### 🔍 Sprint 5: Black Box dan White Box Testing
+
+> Menguji alur checkout, keranjang, dan status pesanan dengan teknik yang terukur.
+
+| Tahap | Kegiatan | Status |
+|:---:|:---|:---:|
+| **5A** | Black Box Testing dengan Equivalence Partitioning dan Boundary Value Analysis: 22 skenario (12 PASS, 7 FAIL, 3 BLOCKED) | ✅ Selesai |
+| **5B** | White Box Testing pada jalur `kirimPesanan()` dan `ubahKuantitas()`: 5 jalur PASS | ✅ Selesai |
+| **5C** | Tindak lanjut 9 temuan dan uji ulang | 🔄 Berjalan |
 
 ---
 
 <a id="dokumentasi"></a>
 <h2 align="center">📂 Navigasi Berkas dan Dokumentasi</h2>
 
-<!-- Sesuaikan nama folder dan file di bawah dengan isi repositori kalian. -->
-
 ### Dokumen Utama
 
 - [🌐 Website Crumella (Live)](https://rplunit052026.github.io/Kelompok-7/): hasil implementasi yang bisa langsung dibuka.
-- [📦 Repositori GitHub](https://github.com/RPLUNIT052026/Kelompok-7): seluruh source code proyek.
+- [📦 Repositori GitHub](https://github.com/RPLUNIT052026/Kelompok-7-DesertCake): seluruh source code proyek.
+- [Project Charter](./Sprint-1/Agile%20Methodologi/CHARTER.md): identitas, lingkup, dan peran tim.
 
-### Artefak Sprint 1 (`docs/sprint-1/`)
+### Artefak Sprint 1 (`Sprint-1/`)
 
-- [Project Charter](./docs/sprint-1/PROJECT-CHARTER.md): lingkup, peran tim, dan metode kerja.
+- [Project Charter](./Sprint-1/Agile%20Methodologi/CHARTER.md)
+- [Perhitungan Function Point & Product Backlog](./Sprint-1/Agile%20Methodologi/PERHITUNGAN%20FUNCTION%20POINT.md)
+- [Rancangan UX/UI & Wireframe](./Sprint-1/Desain%20dan%20Arsitektur/UX_UI_Wireframe_Crumella.md) · [gambar](./Sprint-1/Desain%20dan%20Arsitektur/UX_UI%20_%20Wireframe_Crumella.jpg)
+- [Flowchart Pemesanan](./Sprint-1/Desain%20dan%20Arsitektur/flowchart_pemesanan_crumella.png)
+- [Entity Relationship Diagram (ERD)](./Sprint-1/Desain%20dan%20Arsitektur/ERD_Crumella_Toko_Cake_Dessert.md)
+- [Arsitektur Sistem](./Sprint-1/Desain%20dan%20Arsitektur/Arsitektur_Sistem_Crumella_Toko_Cake_Dessert%20%281%29.md)
+- [Setup Kode](./Sprint-1/Setup%20Code/README.txt): struktur folder, skema database, dan alur sistem.
+- [Proposal Proyek](./Sprint-1/Setup%20Code/Agile_Metodologi_Crumella%20%281%29.md)
 
-### Artefak Sprint 2 (`docs/sprint-2/`)
+### Artefak Sprint 2 (`Sprint-2/`)
 
-- [Desain UI/UX Aplikasi Mobile](./docs/sprint-2/DESAIN-UI-UX.pdf): seluruh layar Crumella.
+- [Dokumentasi Perancangan Sistem (Analisis OOAD)](./Sprint-2/01-analisis-sistem%20.md)
+- [Use Case Diagram](./Sprint-2/Use%20Case%20Diagram%20Crumella.md) · [gambar](./Sprint-2/Use%20Case%20Diagram%20Crumella.png)
+- [Context Diagram](./Sprint-2/context-diagram-crumella.png)
+- [Activity Diagram](./Sprint-2/activity%20Diagram%20Crumella.png)
+- [Sequence Diagram](./Sprint-2/sequence%20diagram%20crumella.md) · [gambar](./Sprint-2/sequence-diagram-crumella.png)
+- [Class Diagram](./Sprint-2/Class%20Diagram%20Crumella.md) · [gambar](./Sprint-2/Class%20Diagram%20Crumella.png)
+- [State Diagram](./Sprint-2/State%20Diagram%20Crumella.md) · [gambar](./Sprint-2/State%20Diagram%20Crumella.png)
+- Diagram UML Berbasis Function Point:
+  [Login](./Sprint-2/Diagram%20UML%20Berbasis%20Function%20Point/Sequence_Diagram_Crumella_2_Login.jpeg) ·
+  [Cari & Detail Produk](./Sprint-2/Diagram%20UML%20Berbasis%20Function%20Point/Sequence_Diagram_Crumella_3_Cari_Detail_Produk.jpeg) ·
+  [Keranjang](./Sprint-2/Diagram%20UML%20Berbasis%20Function%20Point/Sequence_Diagram_Crumella_4_Keranjang.jpeg) ·
+  [Admin Ubah Status](./Sprint-2/Diagram%20UML%20Berbasis%20Function%20Point/Sequence_Diagram_Crumella_5_Admin_Ubah_Status.jpeg)
 
-### Artefak Sprint 3 (root repositori)
+### Artefak Sprint 3 (`Sprint-3/` dan root repositori)
 
-- [`index.html`](./index.html) · [`style.css`](./style.css) · [`script.js`](./script.js): source code website.
+- [Halaman Login](./Sprint-3/Login.html) · [tampilan](./Sprint-3/Login.png)
+- [Halaman Pembeli](./Sprint-3/Pembeli.html) · [tampilan](./Sprint-3/Pembeli.jpeg)
+- [Halaman Payment Gateway](./Sprint-3/Payment%20Gateaway.html) · [tampilan](./Sprint-3/Payment%20Gateway.jpeg)
+- [Halaman Admin](./Sprint-3/Admin.html) · [tampilan](./Sprint-3/admin.jpeg)
+- [`index.html`](./index.html) · [`style.css`](./style.css) · [`script.js`](./script.js) · [`menu-putar.js`](./menu-putar.js): source code website pembeli.
+- [`admin.html`](./admin.html) · [`admin.css`](./admin.css) · [`admin.js`](./admin.js): source code website admin.
 - [`images/`](./images/): foto menu dan aset visual.
+- [`.github/workflows/static.yml`](./.github/workflows/static.yml): deployment ke GitHub Pages.
 
-### Artefak Sprint 4 (`docs/sprint-4/`)
+### Artefak Sprint 4 (`Sprint-4/`)
 
-- [Use Case Diagram](./docs/sprint-4/diagram/use-case.png)
-- [Context Diagram](./docs/sprint-4/diagram/context.png)
-- [Activity Diagram](./docs/sprint-4/diagram/activity.png)
-- [Sequence Diagram](./docs/sprint-4/diagram/sequence.png)
-- [Class Diagram](./docs/sprint-4/diagram/class.png)
-- [Laporan Final Project](./docs/sprint-4/LAPORAN-FINAL-PROJECT.pdf)
+- [Sprint 4 Plan](./Sprint-4/SPRINT-4-PLAN-CRUMELLA.md): tujuan, acceptance criteria, rencana kerja, dan prioritas bug.
+- [Master Test Cases Web Crumella](./Sprint-4/TEST%20CASES%20MASTER%20WEB%20CRUMELLA.md)
+- [Bug & Improvement Notes](./Sprint-4/BUG-REPORT-CRUMELLA.md)
+- [Laporan Sprint 4](./Sprint-4/REPORT%20CRUMELLA.md)
+- [Demo Checklist](./Sprint-4/DEMO-CHECKLIST-CRUMELLA.md)
+
+### Artefak Sprint 5 (`Sprint-5/`)
+
+- [Black Box & White Box Testing](./Sprint-5/BLACK%20BOX%20%20DAN%20WHITE%20BOX%20CRUMELLA.md): teknik EP, BVA, dan pengujian jalur kode.
 
 ### Struktur Repositori
 
 ```text
-Kelompok-7/
+Kelompok-7-DesertCake/
 ├── index.html          # halaman utama website
+├── admin.html          # halaman admin
 ├── style.css           # tampilan dan tema warna Crumella
 ├── script.js           # menu, keranjang, checkout, dan log in
+├── admin.css · admin.js
+├── menu-putar.js
 ├── images/             # foto menu dan aset visual
-├── assets/             # avatar tim untuk README
-└── docs/
-    ├── sprint-1/       # project charter
-    ├── sprint-2/       # desain UI/UX
-    └── sprint-4/       # diagram sistem dan laporan akhir
+├── assets/             # diagram dan avatar tim untuk README
+├── .github/workflows/  # deployment GitHub Pages
+├── Sprint-1/           # charter, function point, desain, arsitektur, setup kode
+├── Sprint-2/           # diagram UML dan analisis sistem
+├── Sprint-3/           # prototipe halaman login, pembeli, payment, admin
+├── Sprint-4/           # rencana, test case, bug report, laporan, demo
+└── Sprint-5/           # black box dan white box testing
 ```
 
 ---
@@ -340,8 +383,8 @@ Kelompok-7/
 ### 🚀 Cara Menjalankan
 
 ```bash
-git clone https://github.com/RPLUNIT052026/Kelompok-7.git
-cd Kelompok-7
+git clone https://github.com/RPLUNIT052026/Kelompok-7-DesertCake.git
+cd Kelompok-7-DesertCake
 # buka index.html di browser, atau kunjungi versi live di GitHub Pages
 ```
 

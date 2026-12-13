@@ -449,3 +449,25 @@ header{top:0;padding-top:12px;background:none;backdrop-filter:none;border:0;poin
 }
 /* navbar muat di layar HP */
 @media(max-width:480px){.nav{padding:0 10px}.logo img{height:28px}.pill{padding:8px 12px;font-size:13px}.pill.solid svg{display:none}}
+/* ===== Ready stock ===== */
+.stok{display:flex;flex-wrap:wrap;gap:2px 8px;margin-top:22px;font:500 13px/1.5 Poppins,system-ui,sans-serif;color:var(--mute)}
+.stok b{color:var(--wine);font-weight:600}
+.stok span::before{content:"·";margin-right:8px}
+@media(max-width:860px){.stok{justify-content:center}}
+/* ===== Latar gradasi: dari kiri bawah ke kanan atas ===== */
+body{background:
+  linear-gradient(to top right,#f3b9b2 0%,#fbd5c4 24%,#fff3e8 50%,#fffaf5 62%,#fde4dc 80%,#f6c6cb 100%);
+  background-attachment:fixed}
+/* ===== Gradasi lembut ===== */
+body{background:
+  radial-gradient(60% 75% at 0% 100%,rgba(244,166,160,.60),transparent 70%),
+  radial-gradient(55% 65% at 100% 0%,rgba(246,184,196,.60),transparent 70%),
+  radial-gradient(50% 60% at 92% 92%,rgba(255,214,170,.55),transparent 70%),
+  radial-gradient(45% 55% at 18% 8%,rgba(255,226,196,.70),transparent 70%),
+  #fff8f2;
+  background-attachment:fixed}
+/* ===== Ready stock di bagian Tentang ===== */
+.about .stok{justify-content:flex-start;margin-top:6px}
+/* ===== Gradasi di semua bagian, termasuk popup ===== */
+main,main>section,main>.hero{background-color:transparent}
+dialog{background:linear-gradient(to top right,#fbd9d2,#fff8f2 50%,#fde0e2)}

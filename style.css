@@ -407,3 +407,8 @@ header{top:0;padding-top:12px;background:none;backdrop-filter:none;border:0;poin
 .cek svg{width:24px;height:24px;fill:none;stroke:var(--peach);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .cek path{stroke-dasharray:1;animation:centang .6s .2s ease-out backwards}
 @keyframes centang{from{stroke-dashoffset:1}}
+
+/* ===== Navbar putih & foto piring berganti ===== */
+.nav{background:#fff}
+.duo .a{content:normal;object-fit:contain;transition:opacity .5s,scale .5s}
+.duo .a.ganti{opacity:0;scale:.85}

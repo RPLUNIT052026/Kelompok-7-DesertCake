@@ -83,6 +83,22 @@ const sub = () => cart.reduce((s,l) => s + price(l),0);
 /* Hero dan langkah */
 document.querySelectorAll('[data-img]').forEach(e => e.src = IMG[e.dataset.img]);
 
+/* Piring di hero: foto berganti tiap 4 detik */
+const PIRING = ['images/croissant-piring.png','images/chocolate-cake-piring.png','images/grape-cake-piring.png'];
+const piringImg = $('.duo .a');
+let piringKe = 0;
+PIRING.forEach(src => { new Image().src = src; });
+piringImg.src = PIRING[0];
+piringImg.alt = 'Sajian dessert Crumella';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
+  piringImg.classList.add('ganti');
+  setTimeout(() => {
+    piringKe = (piringKe + 1) % PIRING.length;
+    piringImg.src = PIRING[piringKe];
+    piringImg.classList.remove('ganti');
+  }, 500);
+}, 4000);
+
 $('.belt div').innerHTML = [
   'Red velvet','Cheesecake','Choco croissant','Strawberry roll',
   'Macaron','Cloudy choco melt','Matcha cake','Cream puff',

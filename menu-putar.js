@@ -45,42 +45,12 @@
   @keyframes kputar{to{rotate:360deg}}
   @keyframes layang{50%{translate:8px -16px;rotate:28deg}}
   @keyframes kmasuk{from{opacity:0;scale:.7}}
-  @media(max-width:760px){.korsel{min-height:600px}.korsel .pp,.korsel .lingkar{top:38%}.korsel .bawah{left:20px;right:20px}}
-  /* ===== Font sama dengan halaman pertama ===== */
-  #menu,#menu button,#menu input,#dProd,#dProd button{font-family:Poppins,system-ui,sans-serif}
-  #menu h2,#menu h3,#dProd h3{font-family:Poppins,system-ui,sans-serif!important;font-weight:700!important;letter-spacing:-.01em}
-  .korsel .raksasa{font:700 clamp(36px,8.5vw,108px)/1.1 Poppins,system-ui,sans-serif;letter-spacing:-.035em}
-  /* ===== Animasi kalem ===== */
-  #menu h2::after{content:none}
-  .korsel .hias{display:none}
-  .korsel .pp{transition:transform 1.3s cubic-bezier(.77,0,.18,1),opacity 1.1s,filter 1.1s}
-  .korsel [data-pos="0"] img{animation:kputar 40s linear infinite}
-  .korsel .raksasa.masuk{animation:naik 1.1s cubic-bezier(.16,1,.3,1)}
-  .korsel .lingkar{transition:background 1.2s ease}
-  .korsel .lingkar.masuk{animation:none}
-  #menu .grid .card{animation:none}
-  #menu .card:hover .pic img{animation:none;transform:scale(1.05)}
-  #menu .card .pic img{transition:transform .7s cubic-bezier(.16,1,.3,1)}
-  @keyframes naik{from{opacity:0;transform:translateY(28px)}}
-  @media(min-width:761px){.korsel{min-height:700px}.korsel .pp{top:55%;width:380px}.korsel .lingkar{top:55%;width:420px}}
-  /* ===== Popup detail ===== */
-  #dProd{margin:auto;width:min(920px,94vw);max-height:90vh;overflow-x:hidden}
-  #dProd[open]{display:grid;grid-template-columns:1fr 1fr;animation:naik .6s cubic-bezier(.16,1,.3,1)}
-  #dProd::before,#dProd::after,#dProd .hero-pic::before,#dProd .hero-pic::after{content:none!important}
-  #dProd .hero-pic{position:relative;min-height:500px;padding:0;overflow:hidden;background:linear-gradient(160deg,#f8dfc8,#eec7a7)}
-  #dProd .hero-pic img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
-  #dProd .hero-pic img[src*="putar-"]{object-fit:contain;padding:28px}
-  #dProd .db{display:flex;flex-direction:column;justify-content:center;padding:36px}
-  #dProd .db h3{font-size:30px!important;line-height:1.2;color:var(--wine)}
-  #dProd .db>.row2:last-child{flex-wrap:wrap;margin-top:12px}
-  #dProd #add{flex:1 1 100%}
-  @media(max-width:760px){#dProd[open]{grid-template-columns:1fr}#dProd .hero-pic{min-height:0;aspect-ratio:4/3}#dProd .db{padding:24px}}`;
+  @media(max-width:760px){.korsel{min-height:600px}.korsel .pp,.korsel .lingkar{top:38%}.korsel .bawah{left:20px;right:20px}}`;
 
   if (typeof ITEMS === 'undefined') return;
   var alat = document.querySelector('#menu .tools');
   if (!alat) return;
   BARU.forEach(function (x) { ITEMS.push(x); });
-  window.animateCards = function () {}; // matikan efek kartu memantul
   renderMenu();
   document.head.insertAdjacentHTML('beforeend', '<style>' + css + '</style>');
 
@@ -125,7 +95,7 @@
   function henti() { clearInterval(jam); }
   function jalan() {
     henti();
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) jam = setInterval(function () { tampil(aktif + 1); }, 4500);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) jam = setInterval(function () { tampil(aktif + 1); }, 3000);
   }
   kotak.addEventListener('mouseenter', henti);
   kotak.addEventListener('mouseleave', jalan);

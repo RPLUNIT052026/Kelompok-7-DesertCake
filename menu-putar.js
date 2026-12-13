@@ -14,7 +14,7 @@
   .korsel{position:relative;overflow:hidden;min-height:640px;margin:28px 0;border-radius:36px}
   .korsel .lingkar{position:absolute;left:50%;top:38%;width:440px;max-width:90%;aspect-ratio:1;border-radius:50%;translate:-50% -50%}
   .korsel .raksasa{position:absolute;left:0;right:0;top:36px;text-align:center;white-space:nowrap;font:700 clamp(36px,8.5vw,108px)/1.1 Poppins,system-ui,sans-serif;letter-spacing:-.035em;z-index:0}
-  .korsel .pp{position:absolute;left:50%;top:38%;width:min(480px,80%);aspect-ratio:1;translate:-50% -50%;padding:0;transition:transform 1.3s cubic-bezier(.77,0,.18,1),opacity 1.1s,filter 1.1s}
+  .korsel .pp{position:absolute;left:50%;top:38%;width:min(440px,74%);aspect-ratio:1;translate:-50% -50%;padding:0;transition:transform 1.3s cubic-bezier(.77,0,.18,1),opacity 1.1s,filter 1.1s}
   .korsel .pp img{width:100%;height:100%;object-fit:contain}
   .korsel .pp img.bulat{object-fit:cover;border-radius:50%}
   .korsel [data-pos="0"]{z-index:3}
@@ -32,7 +32,7 @@
   @keyframes kputar{to{rotate:360deg}}
   @keyframes naik{from{opacity:0;transform:translateY(28px)}}
   @media(max-width:760px){.korsel{min-height:600px}.korsel .bawah{left:20px;right:20px}}
-  @media(min-width:761px){.korsel{min-height:760px}.korsel .pp{top:55%;width:460px}.korsel .lingkar{top:55%;width:500px}}
+  @media(min-width:761px){.korsel{min-height:730px}.korsel .pp{top:55%;width:420px}.korsel .lingkar{top:55%;width:460px}}
   /* ===== Font sama dengan halaman pertama ===== */
   #menu,#menu button,#menu input,#dProd,#dProd button{font-family:Poppins,system-ui,sans-serif}
   #menu h2,#menu h3,#dProd h3{font-family:Poppins,system-ui,sans-serif!important;font-weight:700!important;letter-spacing:-.01em}
@@ -66,7 +66,7 @@
   #menu .korsel .pp img{filter:drop-shadow(0 30px 28px rgba(0,0,0,.45)) drop-shadow(0 4px 6px rgba(0,0,0,.25))}
   #menu .korsel [data-pos="1"],#menu .korsel [data-pos="-1"]{filter:saturate(.85) brightness(.9)}
   @media(min-width:761px){
-    #menu .korsel::after{content:"";position:absolute;left:50%;top:calc(55% + 212px);width:360px;height:40px;translate:-50% 0;background:radial-gradient(ellipse,rgba(0,0,0,.38),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:1;pointer-events:none}
+    #menu .korsel::after{content:"";position:absolute;left:50%;top:calc(55% + 194px);width:330px;height:40px;translate:-50% 0;background:radial-gradient(ellipse,rgba(0,0,0,.38),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:1;pointer-events:none}
   }
   /* ===== Popup detail ===== */
   #dProd{margin:auto;width:min(920px,94vw);max-height:90vh;overflow-x:hidden}

@@ -466,3 +466,17 @@ document.querySelectorAll('.step').forEach(el => { el.classList.add('rv'); io.ob
 
 upd();
 renderMenu();
+/* Menu navbar aktif mengikuti scroll */
+const navLinks = [...document.querySelectorAll('.nav a.l')];
+function spy() {
+  let best = navLinks[0], bt = -Infinity;
+  navLinks.forEach(a => {
+    const s = document.querySelector(a.getAttribute('href'));
+    if (!s) return;
+    const t = s.getBoundingClientRect().top;
+    if (t <= 140 && t > bt) { bt = t; best = a; }
+  });
+  navLinks.forEach(a => a.classList.toggle('on', a === best));
+}
+addEventListener('scroll', spy, { passive: true });
+spy();

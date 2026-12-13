@@ -58,7 +58,8 @@ Langkah pemesanan, kategori, dan kartu menu dibuat oleh JavaScript. Dengan JS ak
 
 **Bukti**
 
-![Source #menu, baris 44–54](bukti/tc-cnt-01-b-source-menu.png)
+![Source #menu, baris 44–54]<img width="1266" height="352" alt="tc nav 01 b source cara dan menu" src="https://github.com/user-attachments/assets/1624adc9-0aec-4c38-b147-bfd7b194a778" />
+
 *tc-cnt-01-b-source-menu.png — View Page Source `#menu`: hanya judul dan elemen kosong.*
 
 ![Source #cara dan #menu, baris 37–55](bukti/tc-nav-01-b-source-cara-dan-menu.png)

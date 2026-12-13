@@ -1,91 +1,88 @@
-/* Crumella - tampilan menu berputar. Data diambil dari kartu menu yang sudah ada. */
+/* Crumella - menu berputar (korsel piring) */
 (function () {
+  // id = id menu di script.js, foto = PNG transparan. Kalau file PNG belum ada, dipakai foto menu (bulat).
+  var SLIDE = [
+    { id: 10, judul: 'Croissant',  foto: 'images/croissant-piring.png', hias: '🍫', warna: '#8a4b2a' },
+    { id: 8,  judul: 'Choco Melt', foto: 'images/putar-2.png', hias: '🍫', warna: '#7a3b22' },
+    { id: 1,  judul: 'Red Velvet', foto: 'images/putar-3.png', hias: '🍓', warna: '#a3242f' },
+    { id: 17, judul: 'Blueberry',  foto: 'images/putar-4.png', hias: '🫐', warna: '#4b2f63' },
+    { id: 25, judul: 'Frappe',     foto: 'images/putar-5.png', hias: '☕', warna: '#9a6231' }
+  ];
   var css = `
   #popWrap{display:none}
-  .putar{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;max-width:860px;margin:24px auto;padding:28px 36px;border-radius:28px;background:var(--wine);color:#f9e4cf;overflow:hidden}
-  .putar h3{font:600 clamp(24px,3vw,32px)/1.15 var(--serif)}
-  .putar .harga{font-weight:700;margin:4px 0}
-  .putar .ket{color:#e9c9b4;font-size:15px;min-height:3.4em}
-  .putar .kecil{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
-  .putar .kecil button{width:46px;height:46px;padding:0;border-radius:50%;overflow:hidden;border:2px solid transparent;transition:transform .2s}
-  .putar .kecil button:hover{transform:translateY(-3px)}
-  .putar .kecil button[aria-pressed=true]{border-color:#f5d5b8;transform:scale(1.1)}
-  .putar .btn{padding:10px 22px;font-size:15px}
-  .putar img{width:100%;height:100%;object-fit:cover;display:block}
-  .putar .piring{width:250px;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid #fff3e6;box-shadow:0 18px 36px rgba(20,0,2,.45)}
-  .putar .piring img{border-radius:50%;animation:putar-foto 15s linear infinite}
-  .putar .piring.masuk{animation:masuk .5s cubic-bezier(.2,.7,.2,1)}
-  .putar .teks.masuk{animation:muncul .6s ease}
-  @keyframes putar-foto{to{transform:rotate(360deg)}}
-  @keyframes masuk{from{opacity:0;transform:scale(.8)}}
-  @keyframes muncul{from{opacity:0;transform:translateY(14px)}}
-  @media(max-width:760px){.putar{grid-template-columns:1fr;padding:24px;text-align:center}.putar .piring{order:-1;justify-self:center;width:200px}.putar .kecil{justify-content:center}}`;
+  .korsel{position:relative;overflow:hidden;min-height:640px;margin:28px 0;border-radius:36px;background:var(--wine);color:#f9e4cf}
+  .korsel .lingkar{position:absolute;left:50%;top:46%;width:440px;max-width:90%;aspect-ratio:1;border-radius:50%;translate:-50% -50%}
+  .korsel .raksasa{position:absolute;left:0;right:0;top:36px;text-align:center;white-space:nowrap;font:700 clamp(46px,11vw,150px)/1 Poppins,sans-serif;text-transform:uppercase}
+  .korsel .pp{position:absolute;left:50%;top:46%;width:min(400px,68%);aspect-ratio:1;translate:-50% -50%;padding:0;transition:transform .8s cubic-bezier(.6,0,.2,1),opacity .8s,filter .8s}
+  .korsel .pp img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 22px 22px rgba(20,0,2,.5))}
+  .korsel .pp img.bulat{object-fit:cover;border-radius:50%}
+  .korsel [data-pos="0"]{z-index:3}
+  .korsel [data-pos="0"] img{animation:kputar 15s linear infinite}
+  .korsel [data-pos="1"]{transform:translateX(92%) scale(.52);filter:brightness(.7);z-index:2}
+  .korsel [data-pos="-1"]{transform:translateX(-92%) scale(.52);filter:brightness(.7);z-index:2}
+  .korsel [data-pos="2"]{transform:translateX(60%) scale(.3);opacity:0;pointer-events:none}
+  .korsel [data-pos="-2"]{transform:translateX(-60%) scale(.3);opacity:0;pointer-events:none}
+  .korsel .hias{position:absolute;font-size:34px;z-index:4;pointer-events:none;animation:layang 4s ease-in-out infinite}
+  .korsel .bawah{position:absolute;left:32px;right:32px;bottom:26px;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .korsel .info{max-width:360px;font-size:15px}
+  .korsel .info b{display:block;font-size:19px}
+  .korsel .aksi{display:flex;gap:10px;align-items:center}
+  .korsel .panah{width:46px;height:46px;border-radius:50%;border:1.5px solid #f5d5b8;color:#f9e4cf;font-size:24px}
+  .korsel .masuk{animation:kmasuk .7s ease}
+  @keyframes kputar{to{rotate:360deg}}
+  @keyframes layang{50%{translate:0 -18px;rotate:20deg}}
+  @keyframes kmasuk{from{opacity:0;scale:.7}}
+  @media(max-width:760px){.korsel{min-height:600px}.korsel .pp,.korsel .lingkar{top:38%}.korsel .bawah{left:20px;right:20px}}`;
 
-  function ambil(kartu, sel) { var el = kartu.querySelector(sel); return el ? el.textContent.trim() : ''; }
+  if (typeof ITEMS === 'undefined') return;
+  var alat = document.querySelector('#menu .tools');
+  if (!alat) return;
+  document.head.insertAdjacentHTML('beforeend', '<style>' + css + '</style>');
 
-  function deskripsi(k) {
-    var item = typeof ITEMS !== 'undefined' && ITEMS.find(function (x) { return x.n === ambil(k, 'h3'); });
-    return item ? item.d : ambil(k, '.m');
+  var kotak = document.createElement('div'); kotak.className = 'korsel';
+  kotak.innerHTML = '<div class="lingkar"></div><div class="raksasa"></div>' +
+    [[8, 30], [84, 24], [20, 66], [76, 64]].map(function (p, i) {
+      return '<span class="hias" aria-hidden="true" style="left:' + p[0] + '%;top:' + p[1] + '%;animation-delay:-' + i + 's"></span>';
+    }).join('') +
+    '<div class="bawah"><div class="info"></div><div class="aksi"><button type="button" class="panah" data-arah="-1" aria-label="Sebelumnya">‹</button><button type="button" class="panah" data-arah="1" aria-label="Berikutnya">›</button><button type="button" class="btn light">Pesan sekarang</button></div></div>';
+  alat.parentNode.insertBefore(kotak, alat);
+
+  var aktif = 0, n = SLIDE.length;
+  var piring = SLIDE.map(function (s, i) {
+    var item = ITEMS.find(function (x) { return x.id === s.id; });
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'pp'; b.setAttribute('aria-label', item.n);
+    var g = new Image(); g.alt = item.n;
+    g.onerror = function () { g.onerror = null; g.className = 'bulat'; g.src = item.img; };
+    g.src = s.foto; b.appendChild(g); b.onclick = function () { tampil(i); };
+    kotak.appendChild(b); return b;
+  });
+
+  function segar(el) { el.classList.remove('masuk'); void el.offsetWidth; el.classList.add('masuk'); }
+
+  function tampil(i) {
+    aktif = (i + n) % n;
+    var s = SLIDE[aktif], item = ITEMS.find(function (x) { return x.id === s.id; });
+    piring.forEach(function (b, k) { b.dataset.pos = ((k - aktif + n + 2) % n) - 2; });
+    var judul = kotak.querySelector('.raksasa'), lingkar = kotak.querySelector('.lingkar');
+    judul.textContent = s.judul; lingkar.style.background = s.warna;
+    kotak.querySelector('.info').innerHTML = '<span>0' + (aktif + 1) + ' / 0' + n + '</span><b>' + item.n + ' · ' + fmt(item.p) + '</b>' + item.d;
+    kotak.querySelectorAll('.hias').forEach(function (h) { h.textContent = s.hias; });
+    segar(judul); segar(lingkar);
   }
 
-  function buat() {
-    var menu = document.getElementById('menu');
-    if (!menu || menu.querySelector('.putar')) return true;
-    var data = Array.from(menu.querySelectorAll('.card')).filter(function (k) { return k.querySelector('.pic img'); })
-      .filter(function (k, i, semua) { return semua.findIndex(function (x) { return ambil(x, 'h3') === ambil(k, 'h3'); }) === i; })
-      .slice(0, 5).map(function (k) {
-        return { foto: k.querySelector('.pic img').src, nama: ambil(k, 'h3'), ket: deskripsi(k), harga: ambil(k, '.pr') };
-      });
-    var alat = menu.querySelector('.tools');
-    if (!data.length || !alat) return false;
+  kotak.querySelectorAll('.panah').forEach(function (p) {
+    p.onclick = function () { tampil(aktif + Number(p.dataset.arah)); };
+  });
+  kotak.querySelector('.btn').onclick = function () { openProd(SLIDE[aktif].id); };
+  tampil(0);
 
-    var gaya = document.createElement('style'); gaya.textContent = css; document.head.appendChild(gaya);
-    var kotak = document.createElement('div'); kotak.className = 'putar';
-    kotak.innerHTML = '<div><div class="teks"><h3></h3><p class="harga"></p><p class="ket"></p></div><div class="kecil"></div><button type="button" class="btn light">Pesan sekarang</button></div><div class="piring"><img alt=""></div>';
-    alat.parentNode.insertBefore(kotak, alat);
-
-    var teks = kotak.querySelector('.teks'), piring = kotak.querySelector('.piring'), aktif = 0;
-    var tombol = data.map(function (d, i) {
-      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', d.nama);
-      var g = new Image(); g.src = d.foto; g.alt = ''; b.appendChild(g);
-      b.onclick = function () { tampil(i); };
-      kotak.querySelector('.kecil').appendChild(b); return b;
-    });
-
-    function tampil(i) {
-      var d = data[i]; aktif = i;
-      teks.querySelector('h3').textContent = d.nama;
-      teks.querySelector('.harga').textContent = d.harga;
-      teks.querySelector('.ket').textContent = d.ket;
-      piring.firstChild.src = d.foto; piring.firstChild.alt = d.nama;
-      tombol.forEach(function (b, n) { b.setAttribute('aria-pressed', n === i); });
-      [teks, piring].forEach(function (el) { el.classList.remove('masuk'); void el.offsetWidth; el.classList.add('masuk'); });
-    }
-
-    kotak.querySelector('.btn').onclick = function () {
-      var kartu = Array.from(menu.querySelectorAll('.card')).find(function (k) { return ambil(k, 'h3') === data[aktif].nama; });
-      if (kartu) kartu.click();
-    };
-    tampil(0);
-
-    // Foto berganti tiap 3 detik; berhenti saat kursor di atas kotak
-    var JEDA = 3000, jam;
-    function henti() { clearInterval(jam); }
-    function jalan() {
-      henti();
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      jam = setInterval(function () { tampil((aktif + 1) % data.length); }, JEDA);
-    }
-    kotak.addEventListener('mouseenter', henti);
-    kotak.addEventListener('mouseleave', jalan);
-    jalan();
-    return true;
+  var jam;
+  function henti() { clearInterval(jam); }
+  function jalan() {
+    henti();
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) jam = setInterval(function () { tampil(aktif + 1); }, 3000);
   }
-
-  function mulai() {
-    if (buat()) return;
-    var pantau = new MutationObserver(function () { if (buat()) pantau.disconnect(); });
-    pantau.observe(document.body, { childList: true, subtree: true });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mulai); else mulai();
+  kotak.addEventListener('mouseenter', henti);
+  kotak.addEventListener('mouseleave', jalan);
+  jalan();
 })();

@@ -20,6 +20,7 @@ const $ = s => document.querySelector(s);
 const fmt = n => 'Rp ' + n.toLocaleString('id-ID');
 const DELIV = 15000;
 
+const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const vis = i => `<img src="${i.img}" alt="${i.n}" loading="lazy">`;
 
 const ITEMS = [
@@ -53,12 +54,13 @@ const ITEMS = [
 
 const CATS = ['Semua','Cake','Cheesecake','Pastry','Cookies','Minuman'];
 const POP = [8,1,13,17,25];
+const NAMA_CAT = {Cake:'Kue',Cookies:'Kue Kering'};
 
 let cat = 'Semua', cart = [], user = null, toastT;
 
 try {
   cart = JSON.parse(localStorage.getItem('crumella-cart') || '[]');
-  user = localStorage.getItem('crumella-user');
+  localStorage.removeItem('crumella-user');
 } catch(e) {}
 
 const save = () => {
@@ -83,21 +85,30 @@ const sub = () => cart.reduce((s,l) => s + price(l),0);
 /* Hero dan langkah */
 document.querySelectorAll('[data-img]').forEach(e => e.src = IMG[e.dataset.img]);
 
-/* Piring di hero: foto berganti tiap 4 detik */
-const PIRING = ['images/croissant-piring.png','images/chocolate-cake-piring.png','images/grape-cake-piring.png'];
-const piringImg = $('.duo .a');
+/* Piring di hero: menggelinding keluar, piring berikutnya menggelinding masuk */
+const PIRING = ['images/croissant-piring.png','images/chocolate-cake-piring.png'];
+const piringImg = $('.duo .a'), piringBox = $('.duo');
 let piringKe = 0;
 PIRING.forEach(src => { new Image().src = src; });
+piringImg.alt = '';
 piringImg.src = PIRING[0];
-piringImg.alt = 'Sajian dessert Crumella';
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
-  piringImg.classList.add('ganti');
-  setTimeout(() => {
-    piringKe = (piringKe + 1) % PIRING.length;
-    piringImg.src = PIRING[piringKe];
-    piringImg.classList.remove('ganti');
-  }, 500);
-}, 4000);
+
+async function gantiPiring() {
+  if (document.hidden) return;
+  const jauh = innerWidth - piringBox.getBoundingClientRect().left + 40;
+  const keluar = piringBox.animate(
+    [{ translate: '0', rotate: '0deg' }, { translate: `${jauh}px`, rotate: '300deg' }],
+    { duration: 700, easing: 'cubic-bezier(.6,-.25,.9,.6)', fill: 'forwards' });
+  await keluar.finished;
+  piringKe = (piringKe + 1) % PIRING.length;
+  piringImg.src = PIRING[piringKe];
+  await piringImg.decode().catch(() => {});
+  piringBox.animate(
+    [{ translate: `${jauh}px`, rotate: '300deg' }, { translate: '0', rotate: '0deg' }],
+    { duration: 1100, easing: 'cubic-bezier(.2,.9,.25,1.12)' });
+  keluar.cancel();
+}
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(gantiPiring, 4500);
 
 $('.belt div').innerHTML = [
   'Red velvet','Cheesecake','Choco croissant','Strawberry roll',
@@ -108,7 +119,7 @@ $('.belt div').innerHTML = [
 $('#steps').innerHTML = [
   ['Pilih dessert','Temukan kue, pastry, dan camilan manis yang dibuat segar setiap hari.'],
   ['Atur pesanan','Pilih jumlah, lalu masukkan ke keranjang.'],
-  ['Checkout','Isi alamat, pilih pembayaran, lalu konfirmasi.'],
+  ['Bayar','Isi alamat, pilih pembayaran, lalu konfirmasi.'],
   ['Pantau pesanan','Ikuti pesananmu dari dapur sampai ke depan pintu.']
 ].map((t,k) => `<div class="step"><b>${k+1}</b><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
 
@@ -117,7 +128,7 @@ const card = i => `<button class="card" data-id="${i.id}" data-c="${i.c}">
   <i class="glare"></i>
   <div class="pic">${vis(i)}</div>
   <h3>${i.n}</h3>
-  <span class="m">★ ${i.r} (${i.v} review) · ${i.c}</span>
+  <span class="m">★ ${i.r} (${i.v} ulasan) · ${NAMA_CAT[i.c] || i.c}</span>
   <span class="pr">${fmt(i.p)}</span>
 </button>`;
 
@@ -128,7 +139,7 @@ function renderMenu() {
   );
 
   $('#chips').innerHTML = CATS.map(c =>
-    `<button class="chip" aria-pressed="${c==cat}" data-cat="${c}">${c}</button>`
+    `<button class="chip" aria-pressed="${c==cat}" data-cat="${c}">${NAMA_CAT[c] || c}</button>`
   ).join('');
 
   $('#popWrap').hidden = !!q || cat != 'Semua';
@@ -177,7 +188,7 @@ function openProd(id) {
         </div>
         <button class="x" aria-label="Tutup">×</button>
       </div>
-      <p style="margin:6px 0"><span style="color:#f0a500">★</span> <b>${i.r}</b> (${i.v} Review)</p>
+      <p style="margin:6px 0"><span style="color:#f0a500">★</span> <b>${i.r}</b> (${i.v} ulasan)</p>
       <p style="margin:10px 0 16px;color:var(--mute)">${i.d}</p>
       <div class="row2">
         <div class="qty">
@@ -241,17 +252,17 @@ function openCart() {
   d.innerHTML = `<div class="kiri">${vis(foto)}</div>
   <div class="kanan">
     <div class="dh">
-      <h3>Your sweet cart</h3>
+      <h3>Keranjang kamu</h3>
       <button class="x" aria-label="Tutup">×</button>
     </div>` + (cart.length
     ? `<div class="db gulir">${daftar}</div>
     <div class="db kaki">
       <div class="tot">
         <div><span>Subtotal</span><b>${fmt(s)}</b></div>
-        <div><span>Delivery</span><b>${fmt(DELIV)}</b></div>
+        <div><span>Ongkos kirim</span><b>${fmt(DELIV)}</b></div>
         <div class="g"><span>Total</span><span>${fmt(s+DELIV)}</span></div>
       </div>
-      <button class="btn" id="go" style="width:100%;margin-top:12px">Checkout</button>
+      <button class="btn" id="go" style="width:100%;margin-top:12px">Lanjut ke pembayaran</button>
     </div>`
     : `<div class="db gulir">
       <p class="empty" style="padding:40px 0">Keranjangmu masih kosong.<br>Pilih dessert favoritmu dulu.</p>
@@ -307,18 +318,18 @@ function openOut() {
     </div>
     <div class="tot">
       <div><span>Subtotal</span><span>${fmt(s)}</span></div>
-      <div><span>Delivery</span><span>${fmt(DELIV)}</span></div>
+      <div><span>Ongkos kirim</span><span>${fmt(DELIV)}</span></div>
       <div class="g"><span>Total</span><span>${fmt(s+DELIV)}</span></div>
     </div>
   </div>
   <div class="kanan">
     <div class="dh">
-      <h3>Checkout</h3>
+      <h3>Pembayaran</h3>
       <button class="x" aria-label="Tutup">×</button>
     </div>
     <form class="db gulir" id="fo">
       <label class="f" for="nm">Nama penerima</label>
-      <input class="in" id="nm" required autocomplete="name" value="${user||''}">
+      <input class="in" id="nm" required autocomplete="name" value="${esc(user||'')}">
 
       <label class="f" for="ad">Alamat pengiriman</label>
       <input class="in" id="ad" required autocomplete="street-address" placeholder="Jalan, nomor rumah, kota">
@@ -380,84 +391,120 @@ function openOut() {
   };
 }
 
-/* Masuk / daftar */
+/* Masuk / daftar
+   Akun disimpan di browser ini. Kata sandi tidak disimpan asli, hanya sidik (hash)-nya. */
+const bacaAkun = () => {
+  try { return JSON.parse(localStorage.getItem('crumella-akun') || '[]'); } catch(e) { return []; }
+};
+
+async function sidik(sandi, garam) {
+  const data = new TextEncoder().encode(garam + ':' + sandi);
+  const hasil = await crypto.subtle.digest('SHA-256', data);
+  return [...new Uint8Array(hasil)].map(b => b.toString(16).padStart(2,'0')).join('');
+}
+
+function setUser(akun) {
+  user = akun ? akun.nama : null;
+  try {
+    akun ? localStorage.setItem('crumella-sesi', akun.email)
+         : localStorage.removeItem('crumella-sesi');
+  } catch(e) {}
+  $('#authBtn').textContent = user ? user.split(' ')[0] : 'Masuk';
+}
+
+const kolom = (id, label, tipe, auto) =>
+  `<label class="f" for="${id}">${label}</label>
+   <input class="in" id="${id}" type="${tipe}" autocomplete="${auto}" required ${tipe=='password'?'minlength="6"':''}>`;
+
 function openAuth(mode='in') {
-  const d = $('#dAuth');
-
-  if (user && !mode.startsWith('up')) {
-    d.innerHTML = `<div class="dh">
-      <h3>Hi, Sweetie ♡</h3>
-      <button class="x" aria-label="Tutup">×</button>
+  const d = $('#dAuth'), up = mode == 'up';
+  const sisi = `<div class="kiri etalase">
+    <div class="kanopi" aria-hidden="true"></div>
+    <div class="isi">
+      <img src="images/image-01.png" alt="Crumella">
+      <h3>${up ? 'Gabung bersama kami' : 'Selamat datang kembali'}</h3>
+      <p>${up ? 'Buat akun untuk memesan dessert favoritmu.' : 'Masuk dan lanjutkan momen manismu.'}</p>
     </div>
-    <div class="db">
-      <p style="margin-bottom:16px">${user}</p>
-      <button class="btn ghost" id="out" style="width:100%">Log out</button>
-    </div>`;
-
-    d.showModal();
-
-    $('#out').onclick = () => {
-      user = null;
-      try { localStorage.removeItem('crumella-user'); } catch(e) {}
-      $('#authBtn').textContent = 'Masuk';
-      d.close();
-      toast('Kamu sudah keluar');
-    };
-    return;
-  }
-
-  const up = mode == 'up';
-
-  d.innerHTML = `<div class="dh">
-    <img src="${IMG.word}" alt="Crumella" style="height:42px;margin-right:auto">
+    <small>Dibuat segar setiap hari di Kota Langsa</small>
+  </div>`;
+  const kepala = `<div class="dh">
+    <h3>${user ? 'Akunmu' : up ? 'Buat akun' : 'Masuk'}</h3>
     <button class="x" aria-label="Tutup">×</button>
-  </div>
-  <form class="db" id="fa">
-    <div class="tabs" role="tablist">
-      <button type="button" role="tab" aria-selected="${!up}" data-m="in">Log In</button>
-      <button type="button" role="tab" aria-selected="${up}" data-m="up">Sign Up</button>
-    </div>
-
-    ${up ? `<label class="f" for="un">Nama</label><input class="in" id="un" required autocomplete="name">` : ''}
-
-    <label class="f" for="em">Email atau username</label>
-    <input class="in" id="em" required autocomplete="username">
-
-    <label class="f" for="pw">Password</label>
-    <input class="in" id="pw" type="password" required minlength="6" autocomplete="${up?'new':'current'}-password">
-
-    <button class="btn" style="width:100%;margin-top:20px">${up?'Daftar':'Log In'}</button>
-    <p style="text-align:center;color:var(--mute);margin-top:14px;font-size:14px">
-      ${up?'Sudah punya akun?':'Belum terdaftar?'}
-      <a href="#" data-m="${up?'in':'up'}" style="color:#0b4de0">${up?'Log In':'Sign Up'}</a>
-    </p>
-  </form>`;
-
-  if (!d.open) d.showModal();
+  </div>`;
 
   d.onclick = e => {
     const m = e.target.closest('[data-m]');
-    if (m) {
-      e.preventDefault();
-      openAuth(m.dataset.m);
-    } else if (e.target.closest('.x') || e.target === d) {
-      d.close();
-    }
+    if (m) { e.preventDefault(); openAuth(m.dataset.m); }
   };
 
-  $('#fa').onsubmit = e => {
+  if (user) {
+    d.innerHTML = sisi + `<div class="kanan">${kepala}
+      <div class="db gulir tengah">
+        <h3 style="font:700 24px var(--sans)">Halo, ${esc(user)}</h3>
+        <p style="color:var(--mute);margin:6px 0 20px">Kamu sudah masuk.</p>
+        <button class="btn ghost" id="out">Keluar</button>
+      </div>
+    </div>`;
+    if (!d.open) d.showModal();
+    $('#out').onclick = () => { setUser(null); d.close(); toast('Kamu sudah keluar'); };
+    return;
+  }
+
+  d.innerHTML = sisi + `<div class="kanan">${kepala}
+    <form class="db gulir" id="fa">
+      <div class="tabs">
+        <button type="button" aria-selected="${!up}" data-m="in">Masuk</button>
+        <button type="button" aria-selected="${up}" data-m="up">Daftar</button>
+      </div>
+      ${up ? kolom('un','Nama','text','name') : ''}
+      ${kolom('em','Email','email','email')}
+      ${kolom('pw','Kata sandi (minimal 6 karakter)','password',up?'new-password':'current-password')}
+      ${up ? kolom('pw2','Ulangi kata sandi','password','new-password') : ''}
+      <label class="lihat"><input type="checkbox" id="lihat"> Tampilkan kata sandi</label>
+      <p class="salah" id="salah" role="alert"></p>
+      <button class="btn" style="width:100%">${up?'Daftar':'Masuk'}</button>
+      <p class="pindah">${up?'Sudah punya akun?':'Belum punya akun?'}
+        <a href="#" data-m="${up?'in':'up'}">${up?'Masuk':'Daftar'}</a></p>
+    </form>
+  </div>`;
+
+  if (!d.open) d.showModal();
+
+  $('#lihat').onchange = e =>
+    d.querySelectorAll('#pw,#pw2').forEach(i => i.type = e.target.checked ? 'text' : 'password');
+
+  $('#fa').onsubmit = async e => {
     e.preventDefault();
-    user = ($('#un') ? $('#un').value : $('#em').value).trim();
-    try { localStorage.setItem('crumella-user',user); } catch(x) {}
-    $('#authBtn').textContent = user.split(' ')[0];
+    const gagal = t => { $('#salah').textContent = t; };
+    const email = $('#em').value.trim().toLowerCase(), sandi = $('#pw').value;
+    const daftar = bacaAkun();
+    let akun = daftar.find(a => a.email == email);
+
+    if (up) {
+      const nama = $('#un').value.trim();
+      if (!nama) return gagal('Nama belum diisi.');
+      if (akun) return gagal('Email ini sudah terdaftar. Silakan masuk.');
+      if (sandi !== $('#pw2').value) return gagal('Kata sandi tidak sama.');
+      const garam = String(crypto.getRandomValues(new Uint32Array(2)));
+      akun = { nama, email, garam, sandi: await sidik(sandi, garam) };
+      try { localStorage.setItem('crumella-akun', JSON.stringify([...daftar, akun])); }
+      catch(x) { return gagal('Browser ini tidak bisa menyimpan akun.'); }
+    } else {
+      if (!akun) return gagal('Email belum terdaftar. Silakan daftar dulu.');
+      if (await sidik(sandi, akun.garam) !== akun.sandi) return gagal('Kata sandi salah.');
+    }
+
+    setUser(akun);
     d.close();
-    toast(up ? 'Akun dibuat. Diskon pesanan pertama aktif!' : `Halo, ${user}!`);
+    toast(up ? 'Akun berhasil dibuat' : `Halo, ${akun.nama}!`);
   };
 }
 
 $('#authBtn').onclick = () => openAuth('in');
 
-if (user) $('#authBtn').textContent = user.split(' ')[0];
+try {
+  setUser(bacaAkun().find(a => a.email == localStorage.getItem('crumella-sesi')));
+} catch(e) {}
 /* ===== Animasi kartu menu ===== */
 const cardIO = new IntersectionObserver(es => {
   es.forEach(e => {

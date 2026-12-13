@@ -11,32 +11,30 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Status-Sprint%205%20Berjalan-5C171B?style=for-the-badge" alt="Status"/>
-<img src="https://img.shields.io/badge/Metodologi-Agile%20%7C%20Scrum-8B4A4A?style=for-the-badge" alt="Metodologi"/>
-<img src="https://img.shields.io/badge/Kelompok-7-B87A6E?style=for-the-badge" alt="Kelompok 7"/>
-<img src="https://img.shields.io/badge/Mata%20Kuliah-Rekayasa%20Perangkat%20Lunak-C99A87?style=for-the-badge" alt="RPL"/>
-<img src="https://img.shields.io/badge/Universitas-Samudra-F5CFB3?style=for-the-badge&labelColor=F5CFB3&color=F5CFB3&logoColor=5C171B" alt="Universitas Samudra"/>
+<img src="https://img.shields.io/badge/SPRINT%205-BERJALAN-B87A6E?style=for-the-badge&labelColor=5C171B" alt="Status Sprint 5 Berjalan"/>
 
 <br/><br/>
 
-<a href="https://rplunit052026.github.io/Kelompok-7/"><img src="https://img.shields.io/badge/%F0%9F%A7%81%20LIVE%20DEMO-Kunjungi%20Website-5C171B?style=for-the-badge&labelColor=8B4A4A" alt="Live Demo"/></a>
-<a href="https://github.com/RPLUNIT052026/Kelompok-7-DesertCake"><img src="https://img.shields.io/badge/%F0%9F%8D%B0%20REPOSITORY-Kelompok--7-B87A6E?style=for-the-badge&labelColor=8B4A4A&logo=github&logoColor=F8E3D2" alt="Repository"/></a>
+<a href="https://rplunit052026.github.io/Kelompok-7/"><img src="https://img.shields.io/badge/%F0%9F%A7%81%20LIVE%20DEMO-KUNJUNGI%20WEBSITE-5C171B?style=for-the-badge&labelColor=5C171B" alt="Live Demo"/></a>&nbsp;
+<a href="https://github.com/RPLUNIT052026/Kelompok-7-DesertCake"><img src="https://img.shields.io/badge/REPOSITORY-KELOMPOK--7-8B4A4A?style=for-the-badge&labelColor=8B4A4A&logo=github&logoColor=F8E3D2" alt="Repositori GitHub"/></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/SWEETIE-4%20Anggota-5C171B?style=flat-square" alt="Anggota"/>
-<img src="https://img.shields.io/badge/SPRINT-5%20Siklus-8B4A4A?style=flat-square" alt="Sprint"/>
-<img src="https://img.shields.io/badge/MENU-26%20Item-B87A6E?style=flat-square" alt="Menu"/>
-<img src="https://img.shields.io/badge/LAYAR-10%20Desain-C99A87?style=flat-square" alt="Layar"/>
-<img src="https://img.shields.io/badge/KATEGORI-4%20Jenis-D9A891?style=flat-square" alt="Kategori"/>
+<sub><b>KELOMPOK 7</b> &nbsp;·&nbsp; AGILE / SCRUM &nbsp;·&nbsp; REKAYASA PERANGKAT LUNAK &nbsp;·&nbsp; INFORMATIKA &nbsp;·&nbsp; UNIVERSITAS SAMUDRA</sub>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F5CFB3&height=8&section=header" width="100%" alt=""/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=D9A891&height=8&section=header" width="100%" alt=""/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B87A6E&height=8&section=header" width="100%" alt=""/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=8B4A4A&height=8&section=header" width="100%" alt=""/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=5C171B&height=8&section=header" width="100%" alt=""/>
+<table align="center">
+  <tr>
+    <td align="center" width="130"><h2>4</h2><sub><b>ANGGOTA</b></sub></td>
+    <td align="center" width="130"><h2>5</h2><sub><b>SPRINT</b></sub></td>
+    <td align="center" width="130"><h2>26</h2><sub><b>MENU</b></sub></td>
+    <td align="center" width="130"><h2>10</h2><sub><b>LAYAR</b></sub></td>
+    <td align="center" width="130"><h2>4</h2><sub><b>KATEGORI</b></sub></td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B87A6E&height=2&section=header" width="45%" alt=""/>
 
 <br/>
 

@@ -1,21 +1,25 @@
 /* Crumella - tampilan menu berputar. Data diambil dari kartu menu yang sudah ada. */
 (function () {
   var css = `
-  .putar{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin:28px 0;padding:44px;border-radius:36px;background:var(--wine);color:#f9e4cf;overflow:hidden}
-  .putar h3{font:600 clamp(30px,4vw,44px)/1.1 var(--serif)}
-  .putar .harga{font-weight:700;margin:8px 0}
-  .putar .ket{color:#e9c9b4;min-height:2em}
-  .putar .kecil{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-  .putar .kecil button{width:64px;height:64px;padding:0;border-radius:50%;overflow:hidden;border:3px solid transparent;transition:transform .2s}
-  .putar .kecil button:hover{transform:translateY(-4px)}
+  #popWrap{display:none}
+  .putar{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;max-width:860px;margin:24px auto;padding:28px 36px;border-radius:28px;background:var(--wine);color:#f9e4cf;overflow:hidden}
+  .putar h3{font:600 clamp(24px,3vw,32px)/1.15 var(--serif)}
+  .putar .harga{font-weight:700;margin:4px 0}
+  .putar .ket{color:#e9c9b4;font-size:15px;min-height:3.4em}
+  .putar .kecil{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+  .putar .kecil button{width:46px;height:46px;padding:0;border-radius:50%;overflow:hidden;border:2px solid transparent;transition:transform .2s}
+  .putar .kecil button:hover{transform:translateY(-3px)}
   .putar .kecil button[aria-pressed=true]{border-color:#f5d5b8;transform:scale(1.1)}
+  .putar .btn{padding:10px 22px;font-size:15px}
   .putar img{width:100%;height:100%;object-fit:cover;display:block}
-  .putar .piring{width:min(400px,100%);aspect-ratio:1;justify-self:center;border-radius:50%;overflow:hidden;border:12px solid #fff3e6;box-shadow:0 24px 50px rgba(20,0,2,.45)}
+  .putar .piring{width:250px;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid #fff3e6;box-shadow:0 18px 36px rgba(20,0,2,.45)}
+  .putar .piring img{border-radius:50%;animation:putar-foto 15s linear infinite}
   .putar .piring.masuk{animation:masuk .5s cubic-bezier(.2,.7,.2,1)}
   .putar .teks.masuk{animation:muncul .6s ease}
-  @keyframes masuk{from{opacity:0;transform:translate(60px,-80px) rotate(-120deg) scale(.7)}}
+  @keyframes putar-foto{to{transform:rotate(360deg)}}
+  @keyframes masuk{from{opacity:0;transform:scale(.8)}}
   @keyframes muncul{from{opacity:0;transform:translateY(14px)}}
-  @media(max-width:760px){.putar{grid-template-columns:1fr;padding:28px;text-align:center}.putar .piring{order:-1;width:min(260px,100%)}.putar .kecil{justify-content:center}}`;
+  @media(max-width:760px){.putar{grid-template-columns:1fr;padding:24px;text-align:center}.putar .piring{order:-1;justify-self:center;width:200px}.putar .kecil{justify-content:center}}`;
 
   function ambil(kartu, sel) { var el = kartu.querySelector(sel); return el ? el.textContent.trim() : ''; }
 
@@ -64,8 +68,8 @@
     };
     tampil(0);
 
-    // Berganti sendiri tiap 2 detik; berhenti saat kursor di atas kotak
-    var JEDA = 2000, jam;
+    // Foto berganti tiap 3 detik; berhenti saat kursor di atas kotak
+    var JEDA = 3000, jam;
     function henti() { clearInterval(jam); }
     function jalan() {
       henti();

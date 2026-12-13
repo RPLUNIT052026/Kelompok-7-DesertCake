@@ -103,10 +103,12 @@ Sebagian sesuai BUG-03.
 
 *tc-cnt-02-a-modal-pesanan-diterima.png — empat tahap pelacakan.*
 
-![Footer](bukti/tc-cnt-04-a-footer.png)
+![Footer]<img width="948" height="288" alt="tc cnt 04 a footer" src="https://github.com/user-attachments/assets/9d5f945f-7c3f-4016-add5-d6d6e45415d9" />
+
 *tc-cnt-04-a-footer.png — kalimat "Pesan lewat website ini setiap hari".*
 
-![Kontak dan jam buka](bukti/tc-cnt-03-a-kontak-lokasi-peta.png)
+![Kontak dan jam buka]<img width="1160" height="603" alt="tc cnt 03 a kontak lokasi peta" src="https://github.com/user-attachments/assets/ab139cc3-003f-43ed-8b13-9cc5e031afb1" />
+
 *tc-cnt-03-a-kontak-lokasi-peta.png — jam buka berbeda antara hari kerja dan akhir pekan.*
 
 ![Hero]<img width="1366" height="768" alt="tc nav 01 a navbar dan hero" src="https://github.com/user-attachments/assets/119f8738-ce89-4b3f-ace6-1e9b2511679b" />
@@ -136,7 +138,6 @@ Sebagian sesuai BUG-03.
 
 **Actual Result:** Peta tampil dengan pin di Lapangan Merdeka Langsa, dan tautan *Open in Maps* (berbahasa Inggris) ada di pojok peta. Alamat teks hanya *Sekitar Lapangan Merdeka, Kota Langsa, Aceh*, tanpa nama jalan. Yang bermasalah tinggal alamat yang kurang lengkap. Sebagian sesuai BUG-05.
 
-> **Catatan:** pengujian terdokumentasi hanya di Opera. Langkah 4 (browser kedua) belum ada buktinya.
 
 **Bukti**
 

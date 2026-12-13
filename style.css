@@ -412,3 +412,40 @@ header{top:0;padding-top:12px;background:none;backdrop-filter:none;border:0;poin
 .nav{background:#fff}
 .duo .a{content:normal;object-fit:contain;transition:opacity .5s,scale .5s}
 .duo .a.ganti{opacity:0;scale:.85}
+/* ===== Piring menggelinding ===== */
+.hero{overflow-x:clip}
+.duo .a.ganti{opacity:1;scale:none}
+/* ===== Masuk & daftar: popup memanjang ===== */
+#dAuth{margin:auto;width:min(920px,94vw);height:min(560px,94vh);max-height:94vh;border-radius:30px;overflow:hidden}
+#dAuth[open]{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:100%}
+.etalase{display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--sand);overflow:hidden;
+  background:radial-gradient(circle at 50% 48%,#7b2a30 0,var(--wine) 45%,#430d12 100%)}
+/* kanopi toko: garis-garis dengan tepi bergelombang */
+.kanopi{--l:46.4px;align-self:stretch;flex:none;height:92px;
+  background:repeating-linear-gradient(90deg,var(--peach) 0 var(--l),#e9a995 var(--l) calc(var(--l)*2));
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--l)/2) no-repeat,radial-gradient(circle closest-side,#000 98%,#0000) left bottom/var(--l) var(--l) repeat-x;
+  mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--l)/2) no-repeat,radial-gradient(circle closest-side,#000 98%,#0000) left bottom/var(--l) var(--l) repeat-x}
+.etalase .isi{margin:auto;padding:12px 32px}
+.etalase img{display:block;width:250px;max-width:100%;margin:0 auto 22px}
+.etalase h3{font:600 34px/1.1 var(--serif);margin-bottom:10px}
+.etalase p{max-width:28ch;margin:auto;color:#e9c9b4;font-size:15px}
+.etalase small{margin:0 24px 22px;padding-top:12px;border-top:1px solid rgba(249,223,201,.3);align-self:stretch;font-size:13px;color:#d9b3a0}
+#dAuth .dh{padding:14px 24px 6px}
+.tengah{display:flex;flex-direction:column;justify-content:center}
+#fa label.f{margin:8px 0 3px}
+#fa .in{padding:7px 14px}
+#fa .tabs{margin:0}
+#fa .tabs button{padding:8px}
+.lihat{display:flex;gap:8px;align-items:center;font-size:14px;margin:8px 0}
+.salah{color:#b3261e;font-size:14px;font-weight:600}
+.salah:not(:empty){margin-bottom:8px}
+.pindah{text-align:center;color:var(--mute);margin-top:8px;font-size:14px}
+.pindah a{color:var(--wine);font-weight:600}
+@media(max-width:760px){
+  #dAuth{height:auto}
+  #dAuth[open]{grid-template-columns:1fr}
+  #dAuth .kiri{display:none}
+  #dAuth .kanan{max-height:92vh}
+}
+/* navbar muat di layar HP */
+@media(max-width:480px){.nav{padding:0 10px}.logo img{height:28px}.pill{padding:8px 12px;font-size:13px}.pill.solid svg{display:none}}

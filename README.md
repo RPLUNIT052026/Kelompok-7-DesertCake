@@ -5,42 +5,34 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C161B,55:8B4A4A,100:B98A7A&height=280&section=header&text=Crumella&fontSize=76&fontColor=F9E4CF&animation=twinkling&fontAlignY=36&desc=Sweet%20Moments%2C%20Better%20Days&descSize=20&descAlignY=57&descAlign=50" width="100%" alt="Crumella - Sweet Moments, Better Days"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C161B,55:8B4A4A,100:B98A7A&height=220&section=header&text=Crumella&fontSize=54&fontColor=F9E4CF&animation=twinkling&fontAlignY=36&desc=Sweet%20Moments%2C%20Better%20Days&descSize=17&descAlignY=57&descAlign=50" width="100%" alt="Crumella - Sweet Moments, Better Days"/>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cupcake.webp" width="60" alt="Cupcake"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Shortcake.webp" width="60" alt="Shortcake"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="60" alt="Sparkles"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="60" alt="Strawberry"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Doughnut.webp" width="60" alt="Doughnut"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=18&duration=4000&pause=2000&color=B98A7A&center=true&vCenter=true&width=860&height=36&lines=%E2%9C%A6+++%C2%B7+++%E2%9C%A7+++%C2%B7+++%E2%9C%A6+++%C2%B7+++%E2%9C%A7+++%C2%B7+++%E2%9C%A6;%E2%9C%A7+++%C2%B7+++%E2%9C%A6+++%C2%B7+++%E2%9C%A7+++%C2%B7+++%E2%9C%A6+++%C2%B7+++%E2%9C%A7" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=30&duration=2200&pause=700&color=5C161B&center=true&vCenter=true&width=760&height=50&lines=Kue%2C+pastry%2C+dan+camilan+manis;Dibuat+segar+setiap+hari+%E2%9C%A6;Pilih%2C+pesan%2C+lalu+pantau+sampai+ke+depan+pintumu" alt="Kue, pastry, dan camilan manis yang dibuat segar setiap hari"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=1800&pause=900&color=5C161B&center=true&vCenter=true&width=860&height=56&background=F5D5B8&lines=%E2%9C%A6+Red+velvet+%E2%9C%A6+Cheesecake+%E2%9C%A6+Choco+croissant+%E2%9C%A6;%E2%9C%A6+Strawberry+roll+%E2%9C%A6+Macaron+%E2%9C%A6+Cloudy+choco+melt+%E2%9C%A6;%E2%9C%A6+Matcha+cake+%E2%9C%A6+Cream+puff+%E2%9C%A6+Affogato+%E2%9C%A6" width="100%" alt="Red velvet, cheesecake, choco croissant, dan lainnya"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=18&duration=5000&pause=2000&color=5C161B&center=true&vCenter=true&width=760&height=50&lines=Kue%2C+pastry%2C+dan+camilan+manis;Dibuat+segar+setiap+hari+%E2%9C%A6;Pilih%2C+pesan%2C+lalu+pantau+sampai+ke+depan+pintumu" alt="Kue, pastry, dan camilan manis yang dibuat segar setiap hari"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/SPRINT%205-BERJALAN-B87A6E?style=for-the-badge&labelColor=5C171B" alt="Status Sprint 5 Berjalan"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://rplunit052026.github.io/Kelompok-7-DesertCake/"><img src="https://img.shields.io/badge/%F0%9F%A7%81%20LIVE%20DEMO-KUNJUNGI%20WEBSITE-5C171B?style=for-the-badge&labelColor=5C171B" alt="Live Demo"/></a>&nbsp;
 <a href="https://github.com/RPLUNIT052026/Kelompok-7-DesertCake"><img src="https://img.shields.io/badge/REPOSITORY-KELOMPOK--7-8B4A4A?style=for-the-badge&labelColor=8B4A4A&logo=github&logoColor=F8E3D2" alt="Repositori GitHub"/></a>
 
-<br/><br/>
+<br/>
 
 <sub><b>KELOMPOK 7</b> &nbsp;·&nbsp; AGILE / SCRUM &nbsp;·&nbsp; REKAYASA PERANGKAT LUNAK &nbsp;·&nbsp; INFORMATIKA &nbsp;·&nbsp; UNIVERSITAS SAMUDRA</sub>
 
-<br/><br/>
+<br/>
 
 <table align="center">
   <tr>
-    <td align="center" width="130"><h2>4</h2><sub><b>ANGGOTA</b></sub></td>
-    <td align="center" width="130"><h2>5</h2><sub><b>SPRINT</b></sub></td>
-    <td align="center" width="130"><h2>26</h2><sub><b>MENU</b></sub></td>
-    <td align="center" width="130"><h2>10</h2><sub><b>LAYAR</b></sub></td>
-    <td align="center" width="130"><h2>4</h2><sub><b>KATEGORI</b></sub></td>
+    <td align="center" width="130"><h3>4</h3><sub><b>ANGGOTA</b></sub></td>
+    <td align="center" width="130"><h3>5</h3><sub><b>SPRINT</b></sub></td>
+    <td align="center" width="130"><h3>26</h3><sub><b>MENU</b></sub></td>
+    <td align="center" width="130"><h3>10</h3><sub><b>LAYAR</b></sub></td>
+    <td align="center" width="130"><h3>4</h3><sub><b>KATEGORI</b></sub></td>
   </tr>
 </table>
 
@@ -60,14 +52,17 @@
 
 </div>
 
----
-
 <a id="tentang"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cupcake.webp" width="34" alt="Cupcake"/> Tentang Crumella</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=TENTANG%20CRUMELLA&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Tentang Crumella"/>
+<br/>
+</div>
 
 <p align="center">
   Banyak orang ingin menikmati <b>kue, pastry, dan camilan manis</b> yang segar,<br/>
-  tetapi repot harus datang langsung ke toko atau bingung memilih.<br/><br/>
+  tetapi repot harus datang langsung ke toko atau bingung memilih.<br/>
   <b>Crumella</b> adalah platform pemesanan <b>cake &amp; dessert</b> yang dirancang sebagai aplikasi mobile<br/>
   dan diwujudkan sebagai website. Pilih dessert, dapatkan penawaran manis, lalu pesan dengan mudah. 🧁
 </p>
@@ -82,36 +77,29 @@
 
 </div>
 
----
-
 <a id="menu"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Shortcake.webp" width="34" alt="Shortcake"/> Menu Populer</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=MENU%20POPULER&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Menu Populer"/>
+<br/>
+</div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=28&duration=1500&pause=1100&color=8B4A4A&center=true&vCenter=true&width=760&height=50&lines=Cloudy+Choco+Melt+%C2%B7+Rp+20.000;Red+Velvet+Berry+Slice+%C2%B7+Rp+28.000;Molten+Choco+Croissant+%C2%B7+Rp+25.000;Caramel+Affogato+%C2%B7+Rp+29.000" alt="Menu Crumella bergantian"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=24&duration=4000&pause=2000&color=F9E4CF&center=true&vCenter=true&width=860&height=110&background=5C161B&lines=%E2%9C%A6+Cloudy+Choco+Melt+%C2%B7+Rp+20.000+%E2%9C%A6;%E2%9C%A6+Red+Velvet+Berry+Slice+%C2%B7+Rp+28.000+%E2%9C%A6;%E2%9C%A6+Molten+Choco+Croissant+%C2%B7+Rp+25.000+%E2%9C%A6;%E2%9C%A6+Caramel+Affogato+%C2%B7+Rp+29.000+%E2%9C%A6" width="100%" alt="Cloudy Choco Melt Rp 20.000, Red Velvet Berry Slice Rp 28.000, Molten Choco Croissant Rp 25.000, Caramel Affogato Rp 29.000"/>
 
 </div>
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%"><img src="images/image-06.png" width="230" alt="Strawberry Velvet Roll"/><br/><b>Strawberry Velvet Roll</b><br/><sub>Rp 26.000</sub></td>
-    <td align="center" width="33%"><img src="images/image-12.png" width="230" alt="Biscoff Cheesecake"/><br/><b>Biscoff Cheesecake</b><br/><sub>Rp 30.000</sub></td>
-    <td align="center" width="33%"><img src="images/image-13.png" width="230" alt="Strawberry Shortcake"/><br/><b>Strawberry Shortcake</b><br/><sub>Rp 27.000</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><img src="images/image-08.png" width="230" alt="Matcha Oreo Cake"/><br/><b>Matcha Oreo Cake</b><br/><sub>Rp 29.000</sub></td>
-    <td align="center" width="33%"><img src="images/image-09.png" width="230" alt="Dubay Chewy Cookie"/><br/><b>Dubay Chewy Cookie</b><br/><sub>Rp 23.000</sub></td>
-    <td align="center" width="33%"><img src="images/image-11.png" width="230" alt="Berry Cheesecake"/><br/><b>Berry Cheesecake</b><br/><sub>Rp 28.000</sub></td>
-  </tr>
-</table>
-
 <p align="center"><a href="https://rplunit052026.github.io/Kelompok-7-DesertCake/#menu"><b>Lihat semua menu →</b></a></p>
 
----
-
 <a id="fitur"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="34" alt="Sparkles"/> Fitur Utama</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=FITUR%20UTAMA&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Fitur Utama"/>
+<br/>
+</div>
 
 <table align="center">
   <tr>
@@ -126,10 +114,13 @@
   </tr>
 </table>
 
----
-
 <a id="alur"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Doughnut.webp" width="34" alt="Doughnut"/> Alur Pemesanan</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=ALUR%20PEMESANAN&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Alur Pemesanan"/>
+<br/>
+</div>
 
 ```mermaid
 flowchart LR
@@ -149,10 +140,13 @@ flowchart LR
     class H done
 ```
 
----
-
 <a id="layar"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cookie.webp" width="34" alt="Cookie"/> Layar Aplikasi</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=LAYAR%20APLIKASI&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Layar Aplikasi"/>
+<br/>
+</div>
 
 <div align="center">
 
@@ -171,10 +165,13 @@ flowchart LR
 
 </div>
 
----
-
 <a id="sprint"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Birthday%20Cake.webp" width="34" alt="Birthday Cake"/> Perjalanan Sprint</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=PERJALANAN%20SPRINT&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Perjalanan Sprint"/>
+<br/>
+</div>
 
 <p align="center">
   Crumella dikerjakan dengan pendekatan <b>Agile/Scrum</b> dalam lima sprint.<br/>
@@ -206,7 +203,9 @@ flowchart LR
 
 </div>
 
-### 🧁 Sprint 1: Inisiasi, Desain dan Arsitektur
+<details>
+<summary><b>🧁 Sprint 1: Inisiasi, Desain dan Arsitektur</b></summary>
+<br/>
 
 > Menentukan arah proyek: apa yang dibuat, untuk siapa, dan bagaimana rancangannya.
 
@@ -216,7 +215,11 @@ flowchart LR
 | **1B** | Rancangan UX/UI dan wireframe (13 layar), flowchart pemesanan, dan ERD | ✅ Selesai |
 | **1C** | Arsitektur sistem, setup kode (struktur folder dan skema database), dan proposal proyek | ✅ Selesai |
 
-### 🎨 Sprint 2: Pemodelan Sistem
+</details>
+
+<details>
+<summary><b>🎨 Sprint 2: Pemodelan Sistem</b></summary>
+<br/>
 
 > Menerjemahkan kebutuhan menjadi model sistem yang jelas dengan pendekatan OOAD.
 
@@ -226,7 +229,11 @@ flowchart LR
 | **2B** | Activity, Sequence, Class, dan State Diagram | ✅ Selesai |
 | **2C** | Diagram UML berbasis Function Point: Login, Cari dan Detail Produk, Keranjang, serta Admin Ubah Status | ✅ Selesai |
 
-### 💻 Sprint 3: Implementasi
+</details>
+
+<details>
+<summary><b>💻 Sprint 3: Implementasi</b></summary>
+<br/>
 
 > Mengubah rancangan menjadi halaman dan website yang bisa dibuka dan dipakai.
 
@@ -236,7 +243,11 @@ flowchart LR
 | **3B** | Website pembeli dan admin dengan HTML, CSS, dan JavaScript: menu, pencarian, keranjang, checkout, serta pengelolaan pesanan | ✅ Selesai |
 | **3C** | Deployment ke GitHub Pages melalui GitHub Actions dan penyesuaian foto menu | ✅ Selesai |
 
-### 🧪 Sprint 4: Pengujian dan Dokumentasi
+</details>
+
+<details>
+<summary><b>🧪 Sprint 4: Pengujian dan Dokumentasi</b></summary>
+<br/>
 
 > Memastikan alur utama berjalan baik dan mencatat temuan secara rapi.
 
@@ -246,7 +257,11 @@ flowchart LR
 | **4B** | Audit statis dan Bug & Improvement Notes: 12 temuan (2 High, 4 Medium, 6 Low) | ✅ Selesai |
 | **4C** | Laporan Sprint 4, Demo Checklist, serta pengujian di browser dan perbaikan bug | 🔄 Berjalan |
 
-### 🔍 Sprint 5: Black Box dan White Box Testing
+</details>
+
+<details>
+<summary><b>🔍 Sprint 5: Black Box dan White Box Testing</b></summary>
+<br/>
 
 > Menguji alur checkout, keranjang, dan status pesanan dengan teknik yang terukur.
 
@@ -256,10 +271,15 @@ flowchart LR
 | **5B** | White Box Testing pada jalur `kirimPesanan()` dan `ubahKuantitas()`: 5 jalur PASS | ✅ Selesai |
 | **5C** | Tindak lanjut 9 temuan dan uji ulang | 🔄 Berjalan |
 
----
+</details>
 
 <a id="dokumentasi"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Chocolate%20Bar.webp" width="34" alt="Chocolate Bar"/> Navigasi Berkas dan Dokumentasi</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=NAVIGASI%20BERKAS%20DAN%20DOKUMENTASI&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Navigasi Berkas dan Dokumentasi"/>
+<br/>
+</div>
 
 ### Dokumen Utama
 
@@ -267,7 +287,9 @@ flowchart LR
 - [📦 Repositori GitHub](https://github.com/RPLUNIT052026/Kelompok-7-DesertCake): seluruh source code proyek.
 - [Project Charter](./Sprint-1/Agile%20Methodologi/CHARTER.md): identitas, lingkup, dan peran tim.
 
-### Artefak Sprint 1 (`Sprint-1/`)
+<details>
+<summary><b>Artefak Sprint 1 (<code>Sprint-1/</code>)</b></summary>
+<br/>
 
 - [Project Charter](./Sprint-1/Agile%20Methodologi/CHARTER.md)
 - [Perhitungan Function Point & Product Backlog](./Sprint-1/Agile%20Methodologi/PERHITUNGAN%20FUNCTION%20POINT.md)
@@ -278,7 +300,11 @@ flowchart LR
 - [Setup Kode](./Sprint-1/Setup%20Code/README.txt): struktur folder, skema database, dan alur sistem.
 - [Proposal Proyek](./Sprint-1/Setup%20Code/Agile_Metodologi_Crumella%20%281%29.md)
 
-### Artefak Sprint 2 (`Sprint-2/`)
+</details>
+
+<details>
+<summary><b>Artefak Sprint 2 (<code>Sprint-2/</code>)</b></summary>
+<br/>
 
 - [Dokumentasi Perancangan Sistem (Analisis OOAD)](./Sprint-2/01-analisis-sistem%20.md)
 - [Use Case Diagram](./Sprint-2/Use%20Case%20Diagram%20Crumella.md) · [gambar](./Sprint-2/Use%20Case%20Diagram%20Crumella.png)
@@ -293,7 +319,11 @@ flowchart LR
   [Keranjang](./Sprint-2/Diagram%20UML%20Berbasis%20Function%20Point/Sequence_Diagram_Crumella_4_Keranjang.jpeg) ·
   [Admin Ubah Status](./Sprint-2/Diagram%20UML%20Berbasis%20Function%20Point/Sequence_Diagram_Crumella_5_Admin_Ubah_Status.jpeg)
 
-### Artefak Sprint 3 (`Sprint-3/` dan root repositori)
+</details>
+
+<details>
+<summary><b>Artefak Sprint 3 (<code>Sprint-3/</code> dan root repositori)</b></summary>
+<br/>
 
 - [Halaman Login](./Sprint-3/Login.html) · [tampilan](./Sprint-3/Login.png)
 - [Halaman Pembeli](./Sprint-3/Pembeli.html) · [tampilan](./Sprint-3/Pembeli.jpeg)
@@ -304,7 +334,11 @@ flowchart LR
 - [`images/`](./images/): foto menu dan aset visual.
 - [`.github/workflows/static.yml`](./.github/workflows/static.yml): deployment ke GitHub Pages.
 
-### Artefak Sprint 4 (`Sprint-4/`)
+</details>
+
+<details>
+<summary><b>Artefak Sprint 4 (<code>Sprint-4/</code>)</b></summary>
+<br/>
 
 - [Sprint 4 Plan](./Sprint-4/SPRINT-4-PLAN-CRUMELLA.md): tujuan, acceptance criteria, rencana kerja, dan prioritas bug.
 - [Master Test Cases Web Crumella](./Sprint-4/TEST%20CASES%20MASTER%20WEB%20CRUMELLA.md)
@@ -312,11 +346,19 @@ flowchart LR
 - [Laporan Sprint 4](./Sprint-4/REPORT%20CRUMELLA.md)
 - [Demo Checklist](./Sprint-4/DEMO-CHECKLIST-CRUMELLA.md)
 
-### Artefak Sprint 5 (`Sprint-5/`)
+</details>
+
+<details>
+<summary><b>Artefak Sprint 5 (<code>Sprint-5/</code>)</b></summary>
+<br/>
 
 - [Black Box & White Box Testing](./Sprint-5/BLACK%20BOX%20%20DAN%20WHITE%20BOX%20CRUMELLA.md): teknik EP, BVA, dan pengujian jalur kode.
 
-### Struktur Repositori
+</details>
+
+<details>
+<summary><b>Struktur Repositori</b></summary>
+<br/>
 
 ```text
 Kelompok-7-DesertCake/
@@ -336,20 +378,21 @@ Kelompok-7-DesertCake/
 └── Sprint-5/           # black box dan white box testing
 ```
 
----
+</details>
 
 <a id="tim"></a>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C171B&height=90&section=header&text=%E2%9C%A8%20%20OUR%20TEAM%20%20%E2%9C%A8&fontSize=28&fontColor=F8E3D2&animation=fadeIn" width="75%" alt="Our Team"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&duration=2800&pause=900&color=8B4A4A&center=true&vCenter=true&width=650&lines=4+SWEETIE+DI+BALIK+CRUMELLA+%F0%9F%A7%81;DESIGNED+WITH+LOVE+%F0%9F%8D%92;CRAFTING+SWEET+EXPERIENCES+%F0%9F%8D%B0" alt="Team typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&duration=5000&pause=2000&color=8B4A4A&center=true&vCenter=true&width=650&lines=4+SWEETIE+DI+BALIK+CRUMELLA+%F0%9F%A7%81;DESIGNED+WITH+LOVE+%F0%9F%8D%92;CRAFTING+SWEET+EXPERIENCES+%F0%9F%8D%B0" alt="Team typing animation"/>
 
 </div>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="34" alt="Strawberry"/> Tim Kami (Kelompok 7)</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=TIM%20KAMI%20%28KELOMPOK%207%29&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Tim Kami (Kelompok 7)"/>
+<br/>
+</div>
 
 <table align="center">
   <tr>
@@ -357,14 +400,14 @@ Kelompok-7-DesertCake/
       <img src="assets/avatar-raisa.svg" width="150" alt="Avatar Raisa"/>
       <h3>Raisa Salsabilla</h3>
       <b>NIM 250504002</b><br/>
-      <sub><b>UX/UI Design</b></sub><br/><br/>
+      <sub><b>UX/UI Design</b></sub><br/>
       <a href="https://github.com/raisasalsabilla"><img src="https://img.shields.io/badge/GitHub-raisasalsabilla-181717?style=for-the-badge&logo=github" alt="GitHub Raisa"/></a>
     </td>
     <td align="center" width="280">
       <img src="assets/avatar-najwa.svg" width="150" alt="Avatar Najwa"/>
       <h3>Faradilatul Najwa</h3>
       <b>NIM 250504015</b><br/>
-      <sub><b>Project Setup</b></sub><br/><br/>
+      <sub><b>Project Setup</b></sub><br/>
       <a href="https://github.com/faradilanajwa275"><img src="https://img.shields.io/badge/GitHub-faradilanajwa275-181717?style=for-the-badge&logo=github" alt="GitHub Najwa"/></a>
     </td>
   </tr>
@@ -373,14 +416,14 @@ Kelompok-7-DesertCake/
       <img src="assets/avatar-yuwan.svg" width="150" alt="Avatar Yuwan"/>
       <h3>Yuwan Shabrina</h3>
       <b>NIM 250504026</b><br/>
-      <sub><b>Agile Methodology</b></sub><br/><br/>
+      <sub><b>Agile Methodology</b></sub><br/>
       <a href="https://github.com/yuwanshabrina"><img src="https://img.shields.io/badge/GitHub-yuwanshabrina-181717?style=for-the-badge&logo=github" alt="GitHub Yuwan"/></a>
     </td>
     <td align="center" width="280">
       <img src="assets/avatar-audiva.svg" width="150" alt="Avatar Audiva"/>
       <h3>Audiva Shavina</h3>
       <b>NIM 250504035</b><br/>
-      <sub><b>Revisi UX/UI</b></sub><br/><br/>
+      <sub><b>Revisi UX/UI</b></sub><br/>
       <a href="https://github.com/audivashavina"><img src="https://img.shields.io/badge/GitHub-audivashavina-181717?style=for-the-badge&logo=github" alt="GitHub Audiva"/></a>
     </td>
   </tr>
@@ -390,10 +433,13 @@ Kelompok-7-DesertCake/
   <sub>Program Studi Informatika · Fakultas Sains dan Teknologi · Universitas Samudra</sub>
 </p>
 
----
-
 <a id="teknologi"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Hot%20Beverage.webp" width="34" alt="Hot Beverage"/> Teknologi dan Toolkit</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=TEKNOLOGI%20DAN%20TOOLKIT&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Teknologi dan Toolkit"/>
+<br/>
+</div>
 
 <div align="center">
 
@@ -423,10 +469,13 @@ cd Kelompok-7-DesertCake
 # buka index.html di browser, atau kunjungi versi live di GitHub Pages
 ```
 
----
-
 <a id="palet"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="34" alt="Strawberry"/> Sweet Palette</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B98A7A&height=2&section=header" width="90%" alt=""/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=5C161B&height=46&section=header&text=SWEET%20PALETTE&fontSize=18&fontColor=F9E4CF&animation=fadeIn&fontAlignY=55" width="300" alt="Sweet Palette"/>
+<br/>
+</div>
 
 <div align="center">
 
@@ -439,22 +488,14 @@ cd Kelompok-7-DesertCake
 
 </div>
 
----
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=22&duration=2600&pause=800&color=5C171B&center=true&vCenter=true&width=650&lines=THE+DESSERT+BOX+IS+READY...+%F0%9F%A7%81;YOUR+SWEET+MOMENT+STARTS+HERE...+%F0%9F%8D%B0;CRUMELLA+%F0%9F%8D%92" alt="Closing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=18&duration=5000&pause=2000&color=5C171B&center=true&vCenter=true&width=650&lines=THE+DESSERT+BOX+IS+READY...+%F0%9F%A7%81;YOUR+SWEET+MOMENT+STARTS+HERE...+%F0%9F%8D%B0;CRUMELLA+%F0%9F%8D%92;TERIMA+KASIH+SUDAH+BERKUNJUNG+%F0%9F%A7%81;SWEET+MOMENTS%2C+BETTER+DAYS+%F0%9F%8D%92;SALAM+MANIS%2C+TIM+CRUMELLA+%F0%9F%8D%B0" alt="Closing animation"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&duration=2800&pause=900&color=8B4A4A&center=true&vCenter=true&width=650&lines=TERIMA+KASIH+SUDAH+BERKUNJUNG+%F0%9F%A7%81;SWEET+MOMENTS%2C+BETTER+DAYS+%F0%9F%8D%92;SALAM+MANIS%2C+TIM+CRUMELLA+%F0%9F%8D%B0" alt="Thank you animation"/>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cupcake.webp" width="48" alt="Cupcake"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="48" alt="Strawberry"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Shortcake.webp" width="48" alt="Shortcake"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C161B,55:8B4A4A,100:B98A7A&height=150&section=footer&animation=twinkling" width="100%" alt=""/>
-
 </div>
+
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=18&duration=4000&pause=2000&color=B98A7A&center=true&vCenter=true&width=860&height=36&lines=%E2%9C%A6+++%C2%B7+++%E2%9C%A7+++%C2%B7+++%E2%9C%A6+++%C2%B7+++%E2%9C%A7+++%C2%B7+++%E2%9C%A6;%E2%9C%A7+++%C2%B7+++%E2%9C%A6+++%C2%B7+++%E2%9C%A7+++%C2%B7+++%E2%9C%A6+++%C2%B7+++%E2%9C%A7" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C161B,55:8B4A4A,100:B98A7A&height=200&section=footer&text=Crumella&fontSize=40&fontColor=F9E4CF&animation=twinkling&fontAlignY=68" width="100%" alt="Crumella"/>

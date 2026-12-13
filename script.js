@@ -141,7 +141,7 @@ document.addEventListener('click',e => {
   const a = e.target.closest('[data-auth]');
   if (a) openAuth(a.dataset.auth);
 
-  if (e.target.closest('.x')) e.target.closest('dialog').close();
+  if (e.target.closest('.x')) e.target.closest('dialog')?.close();
   if (e.target.tagName == 'DIALOG') e.target.close();
 });
 
@@ -202,12 +202,10 @@ function upd() {
 function openCart() {
   const d = $('#dCart'), s = sub();
 
-  d.innerHTML = `<div class="dh">
-    <h3>Your sweet cart</h3>
-    <button class="x" aria-label="Tutup">×</button>
-  </div>
-  <div class="db">` + (cart.length
-    ? cart.map((l,k) => {
+  const foto = ITEMS.find(x => x.id == (cart.length ? cart[cart.length-1].id : 11));
+  const gulir = d.querySelector('.gulir')?.scrollTop || 0;
+
+  const daftar = cart.map((l,k) => {
         const i = ITEMS.find(x => x.id == l.id);
         return `<div class="item">
           <div class="t">${vis(i)}</div>
@@ -222,16 +220,31 @@ function openCart() {
           </div>
           <button class="x" data-del="${k}" aria-label="Hapus ${i.n}" style="font-size:16px">🗑</button>
         </div>`;
-      }).join('') +
-      `<div class="tot">
+      }).join('');
+
+  d.innerHTML = `<div class="kiri">${vis(foto)}</div>
+  <div class="kanan">
+    <div class="dh">
+      <h3>Your sweet cart</h3>
+      <button class="x" aria-label="Tutup">×</button>
+    </div>` + (cart.length
+    ? `<div class="db gulir">${daftar}</div>
+    <div class="db kaki">
+      <div class="tot">
         <div><span>Subtotal</span><b>${fmt(s)}</b></div>
         <div><span>Delivery</span><b>${fmt(DELIV)}</b></div>
         <div class="g"><span>Total</span><span>${fmt(s+DELIV)}</span></div>
       </div>
-      <button class="btn" id="go" style="width:100%;margin-top:20px">Checkout</button>`
-    : `<p class="empty" style="padding:40px 0">Keranjangmu masih kosong.<br>Pilih dessert favoritmu dulu.</p>
-       <button class="btn" style="width:100%" onclick="$('#dCart').close();location.hash='menu'">Lihat menu</button>`
+      <button class="btn" id="go" style="width:100%;margin-top:12px">Checkout</button>
+    </div>`
+    : `<div class="db gulir">
+      <p class="empty" style="padding:40px 0">Keranjangmu masih kosong.<br>Pilih dessert favoritmu dulu.</p>
+      <button class="btn" style="width:100%" onclick="$('#dCart').close();location.hash='menu'">Lihat menu</button>
+    </div>`
   ) + `</div>`;
+
+  const g = d.querySelector('.gulir');
+  g.scrollTop = gulir;
 
   if (!d.open) d.showModal();
 }
@@ -264,35 +277,45 @@ $('#cartBtn').onclick = openCart;
 function openOut() {
   const d = $('#dOut'), s = sub();
 
-  d.innerHTML = `<div class="dh">
-    <h3>Checkout</h3>
-    <button class="x" aria-label="Tutup">×</button>
-  </div>
-  <form class="db" id="fo">
-    <label class="f" for="nm">Nama penerima</label>
-    <input class="in" id="nm" required autocomplete="name" value="${user||''}">
-
-    <label class="f" for="ad">Alamat pengiriman</label>
-    <input class="in" id="ad" required autocomplete="street-address" placeholder="Jalan, nomor rumah, kota">
-
-    <label class="f" style="margin-bottom:0">Metode pembayaran</label>
-    <div class="opts" style="grid-template-columns:1fr;margin-top:8px">
-      ${['Transfer bank','E-wallet','Bayar di tempat (COD)'].map((m,k) =>
-        `<label class="opt" style="position:relative"><input type="radio" name="pay" ${k?'':'checked'}>${m}</label>`
-      ).join('')}
+  d.innerHTML = `<div class="kiri ringkas">
+    <h3>Ringkasan pesanan</h3>
+    <div class="gulir">
+      ${cart.map(l => {
+        const i = ITEMS.find(x => x.id == l.id);
+        return `<div class="baris">
+          ${vis(i)}
+          <span>${l.qty}× ${i.n}</span>
+          <b>${fmt(price(l))}</b>
+        </div>`;
+      }).join('')}
     </div>
-
-    <b>Ringkasan pesanan</b>
-    <div class="tot" style="border:0;margin-top:6px">
-      ${cart.map(l => `<div>
-        <span>${l.qty}× ${ITEMS.find(x => x.id == l.id).n}</span>
-        <span>${fmt(price(l))}</span>
-      </div>`).join('')}
+    <div class="tot">
+      <div><span>Subtotal</span><span>${fmt(s)}</span></div>
       <div><span>Delivery</span><span>${fmt(DELIV)}</span></div>
       <div class="g"><span>Total</span><span>${fmt(s+DELIV)}</span></div>
     </div>
-    <button class="btn" style="width:100%;margin-top:18px">Konfirmasi pesanan</button>
-  </form>`;
+  </div>
+  <div class="kanan">
+    <div class="dh">
+      <h3>Checkout</h3>
+      <button class="x" aria-label="Tutup">×</button>
+    </div>
+    <form class="db gulir" id="fo">
+      <label class="f" for="nm">Nama penerima</label>
+      <input class="in" id="nm" required autocomplete="name" value="${user||''}">
+
+      <label class="f" for="ad">Alamat pengiriman</label>
+      <input class="in" id="ad" required autocomplete="street-address" placeholder="Jalan, nomor rumah, kota">
+
+      <label class="f" style="margin-bottom:0">Metode pembayaran</label>
+      <div class="opts bayar">
+        ${['Transfer bank','E-wallet','Bayar di tempat (COD)'].map((m,k) =>
+          `<label class="opt" style="position:relative"><input type="radio" name="pay" ${k?'':'checked'}>${m}</label>`
+        ).join('')}
+      </div>
+      <button class="btn" style="width:100%">Konfirmasi pesanan</button>
+    </form>
+  </div>`;
 
   d.showModal();
 
@@ -314,15 +337,20 @@ function openOut() {
       localStorage.setItem('crumella-orders', JSON.stringify(orders));
     } catch (err) {}
 
+    const foto = ITEMS.find(x => x.id == cart[0].id);
+
     cart = [];
     save();
     upd();
 
-    d.innerHTML = `<div class="dh">
-      <h3>Pesanan diterima 🎉</h3>
+    d.innerHTML = `<div class="kiri">${vis(foto)}</div>
+    <div class="kanan">
+    <div class="dh">
+      <span class="cek" aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="1" d="M6 12.5l4 4 8-9"/></svg></span>
+      <h3>Pesanan diterima</h3>
       <button class="x" aria-label="Tutup">×</button>
     </div>
-    <div class="db">
+    <div class="db gulir">
       <p style="color:var(--mute)">Terima kasih! Dapur kami mulai menyiapkan dessert-mu.</p>
       <ul class="track">
         <li>Pesanan dikonfirmasi</li>
@@ -331,6 +359,7 @@ function openOut() {
         <li class="o">Sampai, selamat menikmati</li>
       </ul>
       <button class="btn" style="width:100%" onclick="$('#dOut').close()">Kembali ke menu</button>
+    </div>
     </div>`;
   };
 }

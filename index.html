@@ -14,9 +14,9 @@
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="#top" aria-label="Crumella, ke beranda"><img data-img="word" alt="Crumella"></a>
-  <a class="l" href="#top">Beranda</a><a class="l" href="#menu">Menu</a><a class="l" href="#cara">Cara pesan</a><a class="l" href="#promo">Promo</a><a class="l" href="#tentang">Tentang</a><a class="l" href="#kontak">Kontak</a>
+  <a class="l on" href="#top">Beranda</a><a class="l" href="#menu">Menu</a><a class="l" href="#cara">Cara pesan</a><a class="l" href="#promo">Promo</a><a class="l" href="#tentang">Tentang</a><a class="l" href="#kontak">Kontak</a>
   <button class="pill out" id="authBtn">Masuk</button>
-  <button class="pill solid" id="cartBtn" aria-label="Buka keranjang">Keranjang<span class="cnt" id="cnt">0</span></button>
+  <button class="pill solid" id="cartBtn" aria-label="Buka keranjang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Keranjang<span class="cnt" id="cnt">0</span></button>
 </div></header>
 
 <main id="top">
@@ -25,8 +25,7 @@
     <h1><img src="images/image-01.png" alt="Crumella"></h1>
     <p class="tag">Sweet Moments, Better Days</p>
     <p class="d">Kue, pastry, dan camilan manis yang dibuat segar setiap hari. Pilih, pesan, lalu pantau sampai ke depan pintumu.</p>
-    <div class="row"><a class="btn light" href="#menu">Lihat menu</a><button class="btn ghost" style="color:#f9e4cf;box-shadow:inset 0 0 0 2px #f1d6c1" data-auth="up">Daftar &amp; dapat diskon</button></div>
-  </div>
+   <div class="row"><a class="btn" href="#menu">Lihat menu</a><button class="btn ghost" data-auth="up">Daftar &amp; dapat diskon</button></div>
   <div class="duo">
     <img class="a" data-img="red" alt="Potongan red velvet dengan stroberi">
     <img class="b" data-img="lava" alt="Chocolate lava cake dengan es krim">
@@ -102,9 +101,6 @@
 <dialog id="dAuth" aria-label="Masuk atau daftar"></dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="script.js" defer></script>
-</body>
-</html>
 <script src="script.js" defer></script>
 <script src="menu-putar.js" defer></script>
 </body>

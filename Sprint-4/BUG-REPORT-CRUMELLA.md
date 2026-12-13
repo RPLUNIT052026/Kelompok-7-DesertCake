@@ -17,5 +17,21 @@ Tidak ditemukan bug fungsional penghambat pada konten statis yang diaudit. Fitur
 | `NOTE-09` | Tampilan | Jam buka terbaca "Senin - Jumat08:00 - 20:00" tanpa pemisah hari dan jam. Akan dipisah dengan elemen/spasi eksplisit. | `NOTED` |
 | `NOTE-10` | Aksesibilitas & Aset | Nama berkas logo generik (`image-01.png`) dan alt gambar hero belum terkonfirmasi. Akan diberi nama berkas bermakna, alt deskriptif, dan `loading="lazy"`. | `NOTED` |
 
-## 3. Area yang Belum Teruji
+## 3. Temuan (untuk Bug Report)
+
+| No | Temuan | Test Case | Saran |
+|---|---|---|---|
+| 1 | Tidak ada kode / nomor pesanan setelah checkout | `BB-CO-01`, `BB-TR-01` | Tampilkan kode pesanan di jendela `Pesanan diterima` |
+| 2 | Nama penerima menerima angka/simbol | `BB-CO-04` | Validasi hanya huruf dan spasi |
+| 3 | Alamat 1 karakter diterima | `BB-CO-07` | Tentukan panjang minimal alamat |
+| 4 | Tidak ada batas panjang nama | `BB-CO-06` | Tambah `maxlength` |
+| 5 | Tidak ada kontak pembeli (WhatsApp/telepon) | `BB-CO-08` | Tambah field kontak agar penjual bisa konfirmasi |
+| 6 | Tidak ada input pelacakan, garis waktu status hanya tampil sesaat setelah checkout | `BB-TR-02`, `BB-TR-03` | Sediakan cara melacak pesanan lewat kode atau nama |
+| 7 | Info area antar, ongkir, estimasi waktu belum ada, footer bertentangan dengan jam buka | `BB-IN-01` s/d `BB-IN-04` | Lengkapi informasi dan samakan jam buka |
+| 8 | Pesan validasi dan label masih bahasa Inggris (`Please fill out this field.`, `Delivery`, `Your sweet cart`) | `BB-CO-02`, `BB-KR-01` | Samakan ke bahasa Indonesia |
+| 9 | Tidak ada batas maksimal kuantitas (25 porsi diterima) | `BB-KR-05` | Tentukan batas maksimal sesuai stok |
+
+---
+
+## 4. Area yang Belum Teruji
 Menu & pencarian, keranjang, login/daftar, checkout (diskon & WhatsApp), responsif mobile, dan kinerja (Lighthouse).

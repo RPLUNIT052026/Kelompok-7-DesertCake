@@ -471,3 +471,12 @@ body{background:
 /* ===== Gradasi di semua bagian, termasuk popup ===== */
 main,main>section,main>.hero{background-color:transparent}
 dialog{background:linear-gradient(to top right,#fbd9d2,#fff8f2 50%,#fde0e2)}
+/* ===== Kanopi di paling atas halaman ===== */
+body::before{
+  content:"";display:block;height:64px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='124' height='64' viewBox='0 0 124 64'%3E%3Cpath d='M0 0H62V33A31 31 0 0 1 0 33Z' fill='%23fff3e6'/%3E%3Cpath d='M62 0H124V33A31 31 0 0 1 62 33Z' fill='%23ecab96'/%3E%3C/svg%3E") repeat-x center top / 124px 64px;
+  filter:drop-shadow(0 6px 8px rgba(92,22,27,.22));
+}
+@media(max-width:860px){
+  body::before{height:40px;background-size:77px 40px}
+}

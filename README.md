@@ -5,9 +5,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5C171B&height=260&section=header&text=Crumella&fontSize=72&fontColor=F8E3D2&animation=fadeIn&fontAlignY=38&desc=Sweet%20Moments%2C%20Better%20Days&descSize=20&descAlignY=60&descColor=F5CFB3" width="100%" alt="Crumella banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C161B,55:8B4A4A,100:B98A7A&height=280&section=header&text=Crumella&fontSize=76&fontColor=F9E4CF&animation=twinkling&fontAlignY=36&desc=Sweet%20Moments%2C%20Better%20Days&descSize=20&descAlignY=57&descAlign=50" width="100%" alt="Crumella - Sweet Moments, Better Days"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=24&duration=3000&pause=1000&color=5C171B&center=true&vCenter=true&width=760&lines=Welcome+to+Crumella+%F0%9F%A7%81;Pesan+dessert+favoritmu+dengan+mudah+%F0%9F%8D%B0;Dibuat+dengan+cinta+oleh+4+Sweetie+%F0%9F%8D%92" alt="Crumella typing animation"/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cupcake.webp" width="60" alt="Cupcake"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Shortcake.webp" width="60" alt="Shortcake"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="60" alt="Sparkles"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="60" alt="Strawberry"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Doughnut.webp" width="60" alt="Doughnut"/>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=30&duration=2200&pause=700&color=5C161B&center=true&vCenter=true&width=760&height=50&lines=Kue%2C+pastry%2C+dan+camilan+manis;Dibuat+segar+setiap+hari+%E2%9C%A6;Pilih%2C+pesan%2C+lalu+pantau+sampai+ke+depan+pintumu" alt="Kue, pastry, dan camilan manis yang dibuat segar setiap hari"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=1800&pause=900&color=5C161B&center=true&vCenter=true&width=860&height=56&background=F5D5B8&lines=%E2%9C%A6+Red+velvet+%E2%9C%A6+Cheesecake+%E2%9C%A6+Choco+croissant+%E2%9C%A6;%E2%9C%A6+Strawberry+roll+%E2%9C%A6+Macaron+%E2%9C%A6+Cloudy+choco+melt+%E2%9C%A6;%E2%9C%A6+Matcha+cake+%E2%9C%A6+Cream+puff+%E2%9C%A6+Affogato+%E2%9C%A6" width="100%" alt="Red velvet, cheesecake, choco croissant, dan lainnya"/>
 
 <br/>
 
@@ -15,7 +25,7 @@
 
 <br/><br/>
 
-<a href="https://rplunit052026.github.io/Kelompok-7/"><img src="https://img.shields.io/badge/%F0%9F%A7%81%20LIVE%20DEMO-KUNJUNGI%20WEBSITE-5C171B?style=for-the-badge&labelColor=5C171B" alt="Live Demo"/></a>&nbsp;
+<a href="https://rplunit052026.github.io/Kelompok-7-DesertCake/"><img src="https://img.shields.io/badge/%F0%9F%A7%81%20LIVE%20DEMO-KUNJUNGI%20WEBSITE-5C171B?style=for-the-badge&labelColor=5C171B" alt="Live Demo"/></a>&nbsp;
 <a href="https://github.com/RPLUNIT052026/Kelompok-7-DesertCake"><img src="https://img.shields.io/badge/REPOSITORY-KELOMPOK--7-8B4A4A?style=for-the-badge&labelColor=8B4A4A&logo=github&logoColor=F8E3D2" alt="Repositori GitHub"/></a>
 
 <br/><br/>
@@ -39,6 +49,7 @@
 <br/>
 
 <a href="#tentang">📖 Tentang</a> ·
+<a href="#menu">🍰 Menu</a> ·
 <a href="#fitur">✨ Fitur</a> ·
 <a href="#alur">🔄 Alur</a> ·
 <a href="#layar">📱 Layar</a> ·
@@ -52,7 +63,7 @@
 ---
 
 <a id="tentang"></a>
-<h2 align="center">📖 Tentang Crumella</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cupcake.webp" width="34" alt="Cupcake"/> Tentang Crumella</h2>
 
 <p align="center">
   Banyak orang ingin menikmati <b>kue, pastry, dan camilan manis</b> yang segar,<br/>
@@ -73,8 +84,34 @@
 
 ---
 
+<a id="menu"></a>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Shortcake.webp" width="34" alt="Shortcake"/> Menu Populer</h2>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=28&duration=1500&pause=1100&color=8B4A4A&center=true&vCenter=true&width=760&height=50&lines=Cloudy+Choco+Melt+%C2%B7+Rp+20.000;Red+Velvet+Berry+Slice+%C2%B7+Rp+28.000;Molten+Choco+Croissant+%C2%B7+Rp+25.000;Caramel+Affogato+%C2%B7+Rp+29.000" alt="Menu Crumella bergantian"/>
+
+</div>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><img src="images/image-06.png" width="230" alt="Strawberry Velvet Roll"/><br/><b>Strawberry Velvet Roll</b><br/><sub>Rp 26.000</sub></td>
+    <td align="center" width="33%"><img src="images/image-12.png" width="230" alt="Biscoff Cheesecake"/><br/><b>Biscoff Cheesecake</b><br/><sub>Rp 30.000</sub></td>
+    <td align="center" width="33%"><img src="images/image-13.png" width="230" alt="Strawberry Shortcake"/><br/><b>Strawberry Shortcake</b><br/><sub>Rp 27.000</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="images/image-08.png" width="230" alt="Matcha Oreo Cake"/><br/><b>Matcha Oreo Cake</b><br/><sub>Rp 29.000</sub></td>
+    <td align="center" width="33%"><img src="images/image-09.png" width="230" alt="Dubay Chewy Cookie"/><br/><b>Dubay Chewy Cookie</b><br/><sub>Rp 23.000</sub></td>
+    <td align="center" width="33%"><img src="images/image-11.png" width="230" alt="Berry Cheesecake"/><br/><b>Berry Cheesecake</b><br/><sub>Rp 28.000</sub></td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://rplunit052026.github.io/Kelompok-7-DesertCake/#menu"><b>Lihat semua menu →</b></a></p>
+
+---
+
 <a id="fitur"></a>
-<h2 align="center">✨ Fitur Utama</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="34" alt="Sparkles"/> Fitur Utama</h2>
 
 <table align="center">
   <tr>
@@ -92,7 +129,7 @@
 ---
 
 <a id="alur"></a>
-<h2 align="center">🔄 Alur Pemesanan</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Doughnut.webp" width="34" alt="Doughnut"/> Alur Pemesanan</h2>
 
 ```mermaid
 flowchart LR
@@ -115,7 +152,7 @@ flowchart LR
 ---
 
 <a id="layar"></a>
-<h2 align="center">📱 Layar Aplikasi</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cookie.webp" width="34" alt="Cookie"/> Layar Aplikasi</h2>
 
 <div align="center">
 
@@ -137,7 +174,7 @@ flowchart LR
 ---
 
 <a id="sprint"></a>
-<h2 align="center">🚀 Perjalanan Sprint</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Birthday%20Cake.webp" width="34" alt="Birthday Cake"/> Perjalanan Sprint</h2>
 
 <p align="center">
   Crumella dikerjakan dengan pendekatan <b>Agile/Scrum</b> dalam lima sprint.<br/>
@@ -222,11 +259,11 @@ flowchart LR
 ---
 
 <a id="dokumentasi"></a>
-<h2 align="center">📂 Navigasi Berkas dan Dokumentasi</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Chocolate%20Bar.webp" width="34" alt="Chocolate Bar"/> Navigasi Berkas dan Dokumentasi</h2>
 
 ### Dokumen Utama
 
-- [🌐 Website Crumella (Live)](https://rplunit052026.github.io/Kelompok-7/): hasil implementasi yang bisa langsung dibuka.
+- [🌐 Website Crumella (Live)](https://rplunit052026.github.io/Kelompok-7-DesertCake/): hasil implementasi yang bisa langsung dibuka.
 - [📦 Repositori GitHub](https://github.com/RPLUNIT052026/Kelompok-7-DesertCake): seluruh source code proyek.
 - [Project Charter](./Sprint-1/Agile%20Methodologi/CHARTER.md): identitas, lingkup, dan peran tim.
 
@@ -312,21 +349,21 @@ Kelompok-7-DesertCake/
 
 </div>
 
-<h2 align="center">👥 Tim Kami (Kelompok 7)</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="34" alt="Strawberry"/> Tim Kami (Kelompok 7)</h2>
 
 <table align="center">
   <tr>
     <td align="center" width="280">
       <img src="assets/avatar-raisa.svg" width="150" alt="Avatar Raisa"/>
       <h3>Raisa Salsabilla</h3>
-      <img src="https://img.shields.io/badge/NIM-250504002-5C171B?style=for-the-badge" alt="NIM Raisa"/><br/>
+      <b>NIM 250504002</b><br/>
       <sub><b>UX/UI Design</b></sub><br/><br/>
       <a href="https://github.com/raisasalsabilla"><img src="https://img.shields.io/badge/GitHub-raisasalsabilla-181717?style=for-the-badge&logo=github" alt="GitHub Raisa"/></a>
     </td>
     <td align="center" width="280">
       <img src="assets/avatar-najwa.svg" width="150" alt="Avatar Najwa"/>
       <h3>Faradilatul Najwa</h3>
-      <img src="https://img.shields.io/badge/NIM-250504015-8B4A4A?style=for-the-badge" alt="NIM Najwa"/><br/>
+      <b>NIM 250504015</b><br/>
       <sub><b>Project Setup</b></sub><br/><br/>
       <a href="https://github.com/faradilanajwa275"><img src="https://img.shields.io/badge/GitHub-faradilanajwa275-181717?style=for-the-badge&logo=github" alt="GitHub Najwa"/></a>
     </td>
@@ -335,14 +372,14 @@ Kelompok-7-DesertCake/
     <td align="center" width="280">
       <img src="assets/avatar-yuwan.svg" width="150" alt="Avatar Yuwan"/>
       <h3>Yuwan Shabrina</h3>
-      <img src="https://img.shields.io/badge/NIM-250504026-B87A6E?style=for-the-badge" alt="NIM Yuwan"/><br/>
+      <b>NIM 250504026</b><br/>
       <sub><b>Agile Methodology</b></sub><br/><br/>
       <a href="https://github.com/yuwanshabrina"><img src="https://img.shields.io/badge/GitHub-yuwanshabrina-181717?style=for-the-badge&logo=github" alt="GitHub Yuwan"/></a>
     </td>
     <td align="center" width="280">
       <img src="assets/avatar-audiva.svg" width="150" alt="Avatar Audiva"/>
       <h3>Audiva Shavina</h3>
-      <img src="https://img.shields.io/badge/NIM-250504035-C99A87?style=for-the-badge" alt="NIM Audiva"/><br/>
+      <b>NIM 250504035</b><br/>
       <sub><b>Revisi UX/UI</b></sub><br/><br/>
       <a href="https://github.com/audivashavina"><img src="https://img.shields.io/badge/GitHub-audivashavina-181717?style=for-the-badge&logo=github" alt="GitHub Audiva"/></a>
     </td>
@@ -356,7 +393,7 @@ Kelompok-7-DesertCake/
 ---
 
 <a id="teknologi"></a>
-<h2 align="center">🛠️ Teknologi dan Toolkit</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Hot%20Beverage.webp" width="34" alt="Hot Beverage"/> Teknologi dan Toolkit</h2>
 
 <div align="center">
 
@@ -389,7 +426,7 @@ cd Kelompok-7-DesertCake
 ---
 
 <a id="palet"></a>
-<h2 align="center">🎨 Sweet Palette</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="34" alt="Strawberry"/> Sweet Palette</h2>
 
 <div align="center">
 
@@ -412,6 +449,12 @@ cd Kelompok-7-DesertCake
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&duration=2800&pause=900&color=8B4A4A&center=true&vCenter=true&width=650&lines=TERIMA+KASIH+SUDAH+BERKUNJUNG+%F0%9F%A7%81;SWEET+MOMENTS%2C+BETTER+DAYS+%F0%9F%8D%92;SALAM+MANIS%2C+TIM+CRUMELLA+%F0%9F%8D%B0" alt="Thank you animation"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5C171B&height=140&section=footer&animation=fadeIn" width="100%" alt=""/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Cupcake.webp" width="48" alt="Cupcake"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Strawberry.webp" width="48" alt="Strawberry"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Food%20and%20Drink/Shortcake.webp" width="48" alt="Shortcake"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C161B,55:8B4A4A,100:B98A7A&height=150&section=footer&animation=twinkling" width="100%" alt=""/>
 
 </div>
